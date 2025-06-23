@@ -1,15 +1,15 @@
 class Solution:
     def rotateString(self, s: str, goal: str) -> bool:
+        if len(s) != len(goal):
+            return False
         copy = list(s)
-        
         for i in range(len(s)):
-            popped = copy[0]
-            copy.pop(0)
+            popped = copy.pop(0)
             copy.append(popped)
             if copy == list(goal):
                 return True
-            if copy == list(s):
-                return False
+        return s == goal
+        # Time: O(n^2), Space: O(n)
 
 
         
