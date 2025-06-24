@@ -6,6 +6,7 @@ class Solution:
         for interval in intervals:
             if not merged:
                 merged.append(interval)
+                continue
             if merged[-1][1] >= interval[0]:
                 merged[-1][1] = max(interval[1],merged[-1][1])
             else:
