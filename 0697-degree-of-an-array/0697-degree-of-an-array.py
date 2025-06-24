@@ -20,6 +20,8 @@ class Solution:
                 shortest = min(shortest, d)
         return shortest
 
+        # Time: O(n), Space: O(n)
+
                     
                 
 
