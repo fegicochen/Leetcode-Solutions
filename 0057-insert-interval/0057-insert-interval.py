@@ -12,3 +12,5 @@ class Solution:
         result.append(newInterval)     
         return result
 
+        # Time: O(n), Space: O(n)
+
