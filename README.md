@@ -6,6 +6,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0001-two-sum) |
+| [0015-3sum](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0015-3sum) |
 | [0056-merge-intervals](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0057-insert-interval) |
 | [0200-number-of-islands](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0200-number-of-islands) |
@@ -29,6 +30,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0015-3sum) |
 | [0056-merge-intervals](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0056-merge-intervals) |
 ## Hash Table
 |  |
@@ -38,6 +40,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0015-3sum) |
 | [0443-string-compression](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0443-string-compression) |
 ## String
 |  |
