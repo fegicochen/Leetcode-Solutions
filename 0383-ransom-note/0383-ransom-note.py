@@ -6,14 +6,13 @@ class Solution:
             return False
         counts = Counter(magazine)
         for char in ransomNote:
-            if char in counts:
-                if counts[char] <= 0:
-                    return False
-                else:
-                    counts[char] -= 1
-            else:
+            if counts[char] <= 0:
                 return False
+            else:
+                counts[char] -= 1
         return True
+
+        # Time: O(n), Space: O(1)
         
 
         
