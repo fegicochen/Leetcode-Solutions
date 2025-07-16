@@ -14,6 +14,8 @@ class Solution:
             return longest + 1
         else:
             return longest
+        
+        # Time: O(n), Space: O(1)
 
 
 
