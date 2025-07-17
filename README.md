@@ -51,6 +51,7 @@
 ## String
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0067-add-binary) |
 | [0383-ransom-note](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0383-ransom-note) |
 | [0409-longest-palindrome](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0409-longest-palindrome) |
 | [0443-string-compression](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0443-string-compression) |
@@ -71,4 +72,16 @@
 |  |
 | ------- |
 | [0409-longest-palindrome](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0409-longest-palindrome) |
+## Math
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0067-add-binary) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0067-add-binary) |
+## Simulation
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0067-add-binary) |
 <!---LeetCode Topics End-->
