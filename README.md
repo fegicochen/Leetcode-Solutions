@@ -50,6 +50,7 @@
 | [0075-sort-colors](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0075-sort-colors) |
 | [0141-linked-list-cycle](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0443-string-compression](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0443-string-compression) |
+| [0908-middle-of-the-linked-list](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0908-middle-of-the-linked-list) |
 ## String
 |  |
 | ------- |
@@ -112,6 +113,7 @@
 | ------- |
 | [0141-linked-list-cycle](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0206-reverse-linked-list) |
+| [0908-middle-of-the-linked-list](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0908-middle-of-the-linked-list) |
 ## Recursion
 |  |
 | ------- |
