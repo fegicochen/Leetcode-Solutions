@@ -17,5 +17,7 @@ class Solution:
             moves -= 1
         return middle
 
+        # Time: O(n), Space: O(1)
+
 
         
