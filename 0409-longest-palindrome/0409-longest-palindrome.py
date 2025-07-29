@@ -1,22 +1,19 @@
 from collections import Counter
 class Solution:
     def longestPalindrome(self, s: str) -> int:
-        longest = 0
-        single_char = False
-        counts = Counter(s)
-        for value in counts.values():
+        count = Counter(s)
+        length = 0
+        added = False
+        for value in count.values():
             if value % 2 == 0:
-                longest += value
+                length += value
             else:
-                single_char = True
-                longest += (value - 1)
-        if single_char:
-            return longest + 1
-        else:
-            return longest
-        
-        # Time: O(n), Space: O(1)
-
+                if added == False:
+                    length += 1
+                    added = True
+                length += value - 1
+        return length
+                
 
 
 
