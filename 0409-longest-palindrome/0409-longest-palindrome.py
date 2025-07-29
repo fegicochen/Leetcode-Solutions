@@ -13,6 +13,8 @@ class Solution:
                     added = True
                 length += value - 1
         return length
+
+        # Time: O(n), Space: O(1)
                 
 
 
