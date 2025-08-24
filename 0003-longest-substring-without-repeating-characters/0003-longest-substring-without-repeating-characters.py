@@ -12,3 +12,5 @@ class Solution:
                 sub.remove(s[l])
                 l += 1
         return longest
+
+        # Time: O(n), Space: O(n)
