@@ -23,3 +23,5 @@ class Solution:
                 r += 1
     
         return s[best_l: best_r+1]
+
+        # Time: O(n^2), Space: O(1)
