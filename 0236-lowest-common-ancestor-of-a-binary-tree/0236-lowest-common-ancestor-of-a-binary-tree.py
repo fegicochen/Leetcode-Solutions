@@ -20,6 +20,8 @@ class Solution:
             return root
         else:
             return l or r
+        
+        # T: O(n), S: O(h)
 
 
 
