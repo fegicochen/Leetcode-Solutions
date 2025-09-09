@@ -7,6 +7,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0015-3sum) |
+| [0033-search-in-rotated-sorted-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0056-merge-intervals](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0057-insert-interval) |
 | [0075-sort-colors](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0075-sort-colors) |
@@ -166,6 +167,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0278-first-bad-version](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0278-first-bad-version) |
 ## Interactive
