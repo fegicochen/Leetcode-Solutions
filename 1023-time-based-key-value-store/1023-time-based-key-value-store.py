@@ -19,18 +19,16 @@ class TimeMap:
         l = 0
         r = n - 1
         tuples = self.m[key]
+        ans = ""
 
         while l <= r:
             mid = (l+r)//2
-            if tuples[mid][0] == timestamp:
-                return tuples[mid][1]
-            elif tuples[mid][0] < timestamp:
+            if tuples[mid][0] <= timestamp:
+                ans = tuples[mid][1]
                 l = mid + 1
             else:
                 r = mid - 1
-        if r < 0:
-            return ""
-        return tuples[r][1]
+        return ans
 
 
 # Your TimeMap object will be instantiated and called as such:
