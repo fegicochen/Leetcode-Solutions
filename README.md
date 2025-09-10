@@ -61,6 +61,7 @@
 | [0409-longest-palindrome](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0409-longest-palindrome) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0697-degree-of-an-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0697-degree-of-an-array) |
+| [1023-time-based-key-value-store](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1023-time-based-key-value-store) |
 ## Two Pointers
 |  |
 | ------- |
@@ -82,6 +83,7 @@
 | [0438-find-all-anagrams-in-a-string](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0443-string-compression](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0443-string-compression) |
 | [0812-rotate-string](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0812-rotate-string) |
+| [1023-time-based-key-value-store](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1023-time-based-key-value-store) |
 ## String Matching
 |  |
 | ------- |
@@ -133,6 +135,7 @@
 | [0146-lru-cache](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0232-implement-queue-using-stacks) |
+| [1023-time-based-key-value-store](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1023-time-based-key-value-store) |
 ## Queue
 |  |
 | ------- |
@@ -170,6 +173,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0278-first-bad-version](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0278-first-bad-version) |
+| [1023-time-based-key-value-store](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1023-time-based-key-value-store) |
 ## Interactive
 |  |
 | ------- |
