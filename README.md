@@ -16,6 +16,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0200-number-of-islands](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0200-number-of-islands) |
 | [0238-product-of-array-except-self](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0238-product-of-array-except-self) |
+| [0542-01-matrix](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0542-01-matrix) |
 | [0697-degree-of-an-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0697-degree-of-an-array) |
 | [0733-flood-fill](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0733-flood-fill) |
 ## Depth-First Search
@@ -33,6 +34,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0733-flood-fill) |
 ## Union Find
 |  |
@@ -42,6 +44,7 @@
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0733-flood-fill) |
 ## Sorting
 |  |
@@ -119,6 +122,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0070-climbing-stairs](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0070-climbing-stairs) |
+| [0542-01-matrix](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0542-01-matrix) |
 ## Memoization
 |  |
 | ------- |
