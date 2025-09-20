@@ -14,7 +14,7 @@ class Solution:
             r, c = queue.popleft()
             check = [(r+1,c),[r-1,c],(r,c-1),(r,c+1)]
             for row, col in check:
-                if 0 <= row < rows and 0 <= col < cols and mat[row][col] == float('inf'):
+                if 0 <= row < rows and 0 <= col < cols and mat[row][col] > mat[r][c] + 1:
                     mat[row][col] = mat[r][c] + 1
                     queue.append((row,col))
         return mat
