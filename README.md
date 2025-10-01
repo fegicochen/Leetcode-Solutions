@@ -19,6 +19,7 @@
 | [0542-01-matrix](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0542-01-matrix) |
 | [0697-degree-of-an-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0697-degree-of-an-array) |
 | [0733-flood-fill](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0733-flood-fill) |
+| [1036-rotting-oranges](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1036-rotting-oranges) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -40,6 +41,7 @@
 | [0207-course-schedule](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0207-course-schedule) |
 | [0542-01-matrix](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0733-flood-fill) |
+| [1036-rotting-oranges](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1036-rotting-oranges) |
 ## Union Find
 |  |
 | ------- |
@@ -50,6 +52,7 @@
 | [0200-number-of-islands](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0733-flood-fill) |
+| [1036-rotting-oranges](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1036-rotting-oranges) |
 ## Sorting
 |  |
 | ------- |
