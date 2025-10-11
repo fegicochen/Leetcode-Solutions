@@ -59,6 +59,7 @@
 | [0015-3sum](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0015-3sum) |
 | [0056-merge-intervals](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0075-sort-colors) |
+| [0242-valid-anagram](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0242-valid-anagram) |
 ## Hash Table
 |  |
 | ------- |
@@ -68,6 +69,7 @@
 | [0133-clone-graph](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0133-clone-graph) |
 | [0141-linked-list-cycle](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0146-lru-cache) |
+| [0242-valid-anagram](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0383-ransom-note) |
 | [0409-longest-palindrome](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0409-longest-palindrome) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -89,6 +91,7 @@
 | [0005-longest-palindromic-substring](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0008-string-to-integer-atoi) |
 | [0067-add-binary](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0067-add-binary) |
+| [0242-valid-anagram](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0383-ransom-note) |
 | [0409-longest-palindrome](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0409-longest-palindrome) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0438-find-all-anagrams-in-a-string) |
