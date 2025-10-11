@@ -1,9 +1,23 @@
 class Solution:
     def isAnagram(self, s: str, t: str) -> bool:
-        s_list = sorted(s)
-        t_list = sorted(t)
-        return s_list == t_list
+        if len(s) != len(t):
+            return False
 
-        # Time: O(nlogn), Space: O(n)
+        s_map = {}
+        t_map = {}
 
+        for c in s:
+            if c not in s_map:
+                s_map[c] = 1
+            else:
+                s_map[c] += 1
         
+        for c in t:
+            if c not in t_map:
+                t_map[c] = 1
+            else:
+                t_map[c] += 1
+        
+        return s_map == t_map
+
+        # Time: O(n), Space: O(n)
