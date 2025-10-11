@@ -4,6 +4,6 @@ class Solution:
         t_list = sorted(t)
         return s_list == t_list
 
-        # Time: O(n), Space: O(n)
+        # Time: O(nlogn), Space: O(n)
 
         
