@@ -9,17 +9,12 @@ class Solution:
                 
         return best
 
+        # Time: O(n), Space: O(1)
+
         # [8,-19,5,-4,20]
         #              ^
-        # current_max = 21
-        # current = 1
-        
-
-# [-2,1,-3,4,-1,2,1,-5,4]
-#                      ^
-
-# current_max = 6   
-# current = 4 
+        # cur = 21
+        # best = 21
 
 
 
