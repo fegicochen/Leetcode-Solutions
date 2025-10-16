@@ -6,18 +6,13 @@ class Solution:
         for i in range(k):
             res.append(sorted_items[i][0])
         return res
+
+        # Time: O(n log n), Space: O(n)
             
-
-
-        
 """
 Input: nums = [1,1,1,2,2,3], k = 2
 Output: [1,2]
 
 counter = {1:3,2:2,3:1}
 sorted_items = [(1,3),(2,2),(3,1)]
-
-
-
-
 """
