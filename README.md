@@ -8,6 +8,7 @@
 | [0001-two-sum](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0015-3sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0033-search-in-rotated-sorted-array) |
+| [0049-group-anagrams](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0057-insert-interval) |
@@ -60,6 +61,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0015-3sum) |
+| [0049-group-anagrams](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0088-merge-sorted-array) |
@@ -69,6 +71,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0049-group-anagrams](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0133-clone-graph](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0133-clone-graph) |
 | [0141-linked-list-cycle](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0141-linked-list-cycle) |
@@ -95,6 +98,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0008-string-to-integer-atoi) |
+| [0049-group-anagrams](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0067-add-binary) |
 | [0242-valid-anagram](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0383-ransom-note) |
