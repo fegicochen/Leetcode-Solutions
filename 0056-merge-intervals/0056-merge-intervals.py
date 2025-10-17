@@ -1,5 +1,7 @@
 class Solution:
     def merge(self, intervals: List[List[int]]) -> List[List[int]]:
+        if not intervals:
+            return []
         sorted_intervals = sorted(intervals, key=lambda x:x[0])
         merged = [sorted_intervals[0]]
         for i in range(1,len(sorted_intervals)):
