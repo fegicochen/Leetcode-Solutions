@@ -9,6 +9,8 @@ class Solution:
                 merged.append(sorted_intervals[i])
         return merged
 
+    # Time: O(n log n), Space: O(n)
+
 
 """
 [[1,4],[2,3]]
