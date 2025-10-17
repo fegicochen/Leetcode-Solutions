@@ -13,6 +13,8 @@ class Solution:
                 r -= 1
         return best
 
+        # Time: O(n), Space: O(1)
+
 
 
 
