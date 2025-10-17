@@ -1,19 +1,39 @@
 class Solution:
     def merge(self, intervals: List[List[int]]) -> List[List[int]]:
-        intervals.sort(key = lambda interval: interval[0])
-        merged = []
-
-        for interval in intervals:
-            if not merged:
-                merged.append(interval)
-                continue
-            if merged[-1][1] >= interval[0]:
-                merged[-1][1] = max(interval[1],merged[-1][1])
+        sorted_intervals = sorted(intervals, key=lambda x:x[0])
+        merged = [sorted_intervals[0]]
+        for i in range(1,len(sorted_intervals)):
+            if merged[-1][1] >= sorted_intervals[i][0]:
+                merged[-1][1] = max(sorted_intervals[i][1], merged[-1][1])
             else:
-                merged.append(interval)
-        
+                merged.append(sorted_intervals[i])
         return merged
 
-        # Time: O(nlogn), Space: O(n)
+
+"""
+[[1,4],[2,3]]
+         i
+merged = [[1,4]]
+
+
+
+sort them first
+Input: intervals = [[1,3],[2,6],[8,10],[15,18]]
+                            i
+Output: [[1,6],[8,10],[15,18]]
+
+merged = [[1,6],]
+            l
+
+            if merged[-1][1] >= intervals[i][0]:
+                merged[-1][1] = intervals[i][1]
+            else:
+                merged.append(intevals[i])
+
+
+
+
+"""
+
 
         
