@@ -5,4 +5,6 @@ class Solution:
             if count[char] == 1:
                 return index
         return -1
+
+        # Time: O(n), Space: O(n)
         
