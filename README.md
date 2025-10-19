@@ -84,6 +84,7 @@
 | [0242-valid-anagram](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0383-ransom-note) |
+| [0387-first-unique-character-in-a-string](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0409-longest-palindrome) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0697-degree-of-an-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0697-degree-of-an-array) |
@@ -110,6 +111,7 @@
 | [0067-add-binary](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0067-add-binary) |
 | [0242-valid-anagram](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0383-ransom-note) |
+| [0387-first-unique-character-in-a-string](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0409-longest-palindrome) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0443-string-compression](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0443-string-compression) |
@@ -128,6 +130,7 @@
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0383-ransom-note) |
+| [0387-first-unique-character-in-a-string](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 ## Greedy
 |  |
 | ------- |
@@ -177,6 +180,7 @@
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0232-implement-queue-using-stacks) |
+| [0387-first-unique-character-in-a-string](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 ## Linked List
 |  |
 | ------- |
