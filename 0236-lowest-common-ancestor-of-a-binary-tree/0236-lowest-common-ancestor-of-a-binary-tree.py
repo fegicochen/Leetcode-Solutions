@@ -20,5 +20,7 @@ class Solution:
             return root
         return left or right
 
+        # Time: O(n), Space; O(h)
+
 
         
