@@ -12,7 +12,7 @@ class Solution:
         
         if root == p or root == q:
             return root
-        
+
         l = self.lowestCommonAncestor(root.left, p, q)
         r = self.lowestCommonAncestor(root.right, p, q)
 
@@ -20,12 +20,5 @@ class Solution:
             return root
         else:
             return l or r
-        
-        # T: O(n), S: O(h)
-
-
-
-
-
 
         
