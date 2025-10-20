@@ -14,6 +14,8 @@ class Solution:
         teams.sort(key=lambda t: ([-c for c in counts[t]], t))
         return ''.join(teams)
 
+        # Time: O(v * t + t^2), Space: O(t^2)
+
 
 """
 Input: votes = ["ABC","ACB","ABC","ACB","ACB"]
