@@ -1,32 +1,41 @@
 class Solution:
     def threeSum(self, nums: List[int]) -> List[List[int]]:
-        nums.sort()
         n = len(nums)
-        res = []
+        res = set()        # store canonical (a<=b<=c) tuples
+        used_i = set()     # skip duplicate anchors
 
         for i in range(n):
-            # skip duplicates of i
-            if i > 0 and nums[i] == nums[i-1]:
+            a = nums[i]
+            if a in used_i:
                 continue
-            low = i + 1
-            hi = n - 1
-            while low < hi:
-                total = nums[i] + nums[low] + nums[hi]
-                if total == 0:
-                    res.append([nums[i],nums[low],nums[hi]])
-                    low += 1
-                    hi -= 1
-                    while low < hi and nums[low] == nums[low-1]:
-                        low += 1
-                    while low < hi and nums[hi] == nums[i+1]:
-                        hi -= 1
-                elif total < 0:
-                    low += 1
-                else:
-                    hi -= 1
-        return res
+            used_i.add(a)
 
-        # Time: O(n^2), Space: O(1)
+            need = -a
+            seen = set()       # values we've seen for this i
+            used_pair = set()  # prevents adding same pair for this i
+
+            for j in range(i + 1, n):
+                b = nums[j]
+                c = need - b
+                if c in seen:
+                    # canonicalize to avoid dup triplets across different i/j orders
+                    trip = tuple(sorted((a, b, c)))
+                    if trip not in res and (min(b, c), max(b, c)) not in used_pair:
+                        res.add(trip)
+                        used_pair.add((min(b, c), max(b, c)))
+                seen.add(b)
+
+        return [list(t) for t in res]
+
+"""
+Input: nums = [-1,0,1,2,-1,-4]
+                i j
+Output: [[-1,-1,2],[-1,0,1]]
+
+{-1: (0,1)}
+1
+0 - 1
 
 
-
+"""
+        
