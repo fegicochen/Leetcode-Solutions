@@ -23,6 +23,8 @@ class Solution:
 
         return [start,end]
 
+        # Time: O(log n), Space: O(1)
+
 """
 [5,7,7,8,8,10]
        l        
