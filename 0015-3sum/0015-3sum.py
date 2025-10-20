@@ -4,15 +4,15 @@ class Solution:
         res = []
         n = len(nums)
 
-        for i in range(n):
+        for i in range(n - 2):
             if nums[i] > 0:
                 break
             if i > 0 and nums[i] == nums[i - 1]:
                 continue
             l = i + 1
             h = n - 1
+            target = -nums[i]
             while l < h:
-                target = -nums[i]
                 s = nums[l] + nums[h]
                 if s == target:
                     res.append([nums[i],nums[l],nums[h]])
