@@ -1,40 +1,49 @@
 class Solution:
     def threeSum(self, nums: List[int]) -> List[List[int]]:
+        nums.sort()
+        res = []
         n = len(nums)
-        res = set()        # store canonical (a<=b<=c) tuples
-        used_i = set()     # skip duplicate anchors
 
         for i in range(n):
-            a = nums[i]
-            if a in used_i:
+            if nums[i] > 0:
+                break
+            if i > 0 and nums[i] == nums[i - 1]:
                 continue
-            used_i.add(a)
+            l = i + 1
+            h = n - 1
+            while l < h:
+                target = -nums[i]
+                s = nums[l] + nums[h]
+                if s == target:
+                    res.append([nums[i],nums[l],nums[h]])
+                    l += 1
+                    h -= 1
+                    while l < h and nums[l] == nums[l - 1]:
+                        l += 1
+                    while l < h and nums[h] == nums[h + 1]:
+                        h -= 1
+                elif s < target:
+                    l += 1
+                else:
+                    h -= 1
+        return res
 
-            need = -a
-            seen = set()       # values we've seen for this i
-            used_pair = set()  # prevents adding same pair for this i
 
-            for j in range(i + 1, n):
-                b = nums[j]
-                c = need - b
-                if c in seen:
-                    # canonicalize to avoid dup triplets across different i/j orders
-                    trip = tuple(sorted((a, b, c)))
-                    if trip not in res and (min(b, c), max(b, c)) not in used_pair:
-                        res.add(trip)
-                        used_pair.add((min(b, c), max(b, c)))
-                seen.add(b)
 
-        return [list(t) for t in res]
+
 
 """
-Input: nums = [-1,0,1,2,-1,-4]
-                i j
+Input: nums = [-4,-1,-1,0,1,2]
+             i 
+                   l
+                            h 
+target = 4
+s = 1
+1 < 4
+
 Output: [[-1,-1,2],[-1,0,1]]
 
-{-1: (0,1)}
-1
-0 - 1
+
 
 
 """
