@@ -9,6 +9,10 @@ class Solution:
                 break
             if i > 0 and nums[i] == nums[i - 1]:
                 continue
+            if nums[i] + nums[i + 1] + nums[i + 2] > 0:
+                break
+            if nums[i] + nums[-1] + nums[-2] < 0:
+                continue
             l = i + 1
             h = n - 1
             target = -nums[i]
