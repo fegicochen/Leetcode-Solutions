@@ -30,6 +30,7 @@
 | [0907-koko-eating-bananas](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0907-koko-eating-bananas) |
 | [1036-rotting-oranges](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1036-rotting-oranges) |
 | [1483-rank-teams-by-votes](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1483-rank-teams-by-votes) |
+| [3202-high-access-employees](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3202-high-access-employees) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -75,6 +76,7 @@
 | [0242-valid-anagram](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [1483-rank-teams-by-votes](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1483-rank-teams-by-votes) |
+| [3202-high-access-employees](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3202-high-access-employees) |
 ## Hash Table
 |  |
 | ------- |
@@ -96,6 +98,7 @@
 | [0697-degree-of-an-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0697-degree-of-an-array) |
 | [1023-time-based-key-value-store](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1023-time-based-key-value-store) |
 | [1483-rank-teams-by-votes](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1483-rank-teams-by-votes) |
+| [3202-high-access-employees](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3202-high-access-employees) |
 ## Two Pointers
 |  |
 | ------- |
@@ -125,6 +128,7 @@
 | [0812-rotate-string](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0812-rotate-string) |
 | [1023-time-based-key-value-store](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1023-time-based-key-value-store) |
 | [1483-rank-teams-by-votes](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1483-rank-teams-by-votes) |
+| [3202-high-access-employees](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3202-high-access-employees) |
 ## String Matching
 |  |
 | ------- |
