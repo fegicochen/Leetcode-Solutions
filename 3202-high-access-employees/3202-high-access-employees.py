@@ -25,10 +25,12 @@ class Solution:
                     l += 1
             else:
                 l += 1
-                while access_times[l][0] == access_times[l-1][0]:
+                while l < len(access_times) and access_times[l][0] == access_times[l-1][0]:
                         l += 1
 
         return res
+
+        # Time: O(n log n), Space: O(n)
 """
 Input: access_times = [["a","0549"],["b","0457"],["a","0532"],["a","0621"],["b","0540"]]
 [["a","0532"],["a","0549"],["a","0621"],["b","0457"],["b","0540"]]
