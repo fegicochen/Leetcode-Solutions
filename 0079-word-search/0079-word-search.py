@@ -34,7 +34,7 @@ class Solution:
         
         return False
 
-        # Time: O((m * n)^2)
+        # Time: O((m * n)^2), Space: O(L)
 
 
         
