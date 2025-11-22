@@ -24,7 +24,5 @@ class Solution:
                     edge_cnt[nei] -= 1
                     if edge_cnt[nei] == 1:
                         leaves.append(nei)
-                    
-
-
-
+        
+        # Time: O(n), Space: O(n)
