@@ -7,22 +7,24 @@
 
 class Solution:
     def lowestCommonAncestor(self, root: 'TreeNode', p: 'TreeNode', q: 'TreeNode') -> 'TreeNode':
-        if not root:
-            return None
-        
-        if root == p or root == q:
-            return root
-       
-        left = self.lowestCommonAncestor(root.left,p,q)
-        right = self.lowestCommonAncestor(root.right,p,q)
+        lca = [root]
 
-        if (left == p or left == q) and (right == p or right == q):
-            return root
-        elif left == None:
-            return right
-        else:
-            return left
+        def search(root):
+            if not root:
+                return
+            
+            lca[0] = root
+            if root is p or root is q:
+                return
+            elif root.val < p.val and root.val < q.val:
+                search(root.right)
+            elif root.val > p.val and root.val > q.val:
+                search(root.left)
+            else:
+                return
         
+        search(root)
+        return lca[0]
         
 
 
