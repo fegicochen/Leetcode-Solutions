@@ -25,6 +25,8 @@ class Solution:
         
         search(root)
         return lca[0]
+
+        # Time: O(h), Space:O(h)
         
 
 
