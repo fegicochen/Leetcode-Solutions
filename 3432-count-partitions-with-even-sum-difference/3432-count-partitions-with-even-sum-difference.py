@@ -12,3 +12,5 @@ class Solution:
                 even += 1
         
         return even
+
+    # Time: O(n^2), Space: O(1)
