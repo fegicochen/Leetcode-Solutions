@@ -19,7 +19,7 @@ class Solution:
             return True
         
         return (self.isSubtree(root.left, subRoot) or
-        self.isSubtree(root.right, subRoot))
+                self.isSubtree(root.right, subRoot))
 
 
     def sameTree(self, s, t):
@@ -28,7 +28,7 @@ class Solution:
         
         if s and t and s.val == t.val:
             return (self.sameTree(s.left,t.left) and
-            self.sameTree(s.right,t.right))
+                    self.sameTree(s.right,t.right))
         
         return False
                 
