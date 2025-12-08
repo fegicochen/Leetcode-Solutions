@@ -20,6 +20,8 @@ class Solution:
         
         return (self.isSubtree(root.left, subRoot) or
                 self.isSubtree(root.right, subRoot))
+    
+    # Time: O(n * m), Space: O(n + m)
 
 
     def sameTree(self, s, t):
