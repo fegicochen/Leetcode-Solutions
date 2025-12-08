@@ -13,13 +13,7 @@ class Solution:
             return False
     
         if p.val != q.val:
-                return False
-
-        # if (p.left and not q.left) or (not p.left and q.left):
-        #     return False
-
-        # if (p.right and not q.right) or (not p.right and q.right):
-        #     return False
+            return False
         
         left_same = self.isSameTree(p.left, q.left)
         
