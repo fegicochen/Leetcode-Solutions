@@ -5,18 +5,22 @@ class KthLargest:
         self.heap = nums
         self.k = k
         heapq.heapify(self.heap)
+
         while len(self.heap) > k:
             heapq.heappop(self.heap)
+    
+    # Time: O(n log n), Space: O(n)
         
     def add(self, val: int) -> int:
         heapq.heappush(self.heap, val)
+
         while len(self.heap) > self.k:
             heapq.heappop(self.heap)
 
         return self.heap[0]
+    
+    # Time: O(log k), Space: O(1)
         
-        
-
 
 # Your KthLargest object will be instantiated and called as such:
 # obj = KthLargest(k, nums)
