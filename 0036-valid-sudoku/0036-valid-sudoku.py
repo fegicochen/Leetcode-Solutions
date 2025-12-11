@@ -3,7 +3,6 @@ class Solution:
         rows = len(board)
         columns = len(board[0])
 
-
         def isRowValid(r):
             seen = set()
             for c in range(columns):
@@ -49,4 +48,5 @@ class Solution:
                     return False
         
         return True
-         
+
+    # Time: O(m * n), Space: O(m + n)
