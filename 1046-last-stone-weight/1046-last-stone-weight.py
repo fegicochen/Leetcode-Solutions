@@ -15,3 +15,5 @@ class Solution:
                 heapq.heappush(max_heap, -diff)
         
         return -max_heap[0] if max_heap else 0
+    
+    # Time: O(n log n), Space: O(n)
