@@ -32,6 +32,7 @@
 | [0697-degree-of-an-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0697-degree-of-an-array) |
 | [0733-flood-fill](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0733-flood-fill) |
 | [0739-daily-temperatures](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0739-daily-temperatures) |
+| [0746-min-cost-climbing-stairs](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0907-koko-eating-bananas](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0907-koko-eating-bananas) |
 | [1036-rotting-oranges](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1036-rotting-oranges) |
 | [1046-last-stone-weight](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1046-last-stone-weight) |
@@ -209,6 +210,7 @@
 | [0070-climbing-stairs](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0542-01-matrix](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0542-01-matrix) |
+| [0746-min-cost-climbing-stairs](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0746-min-cost-climbing-stairs) |
 ## Memoization
 |  |
 | ------- |
