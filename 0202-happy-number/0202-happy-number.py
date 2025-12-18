@@ -13,14 +13,5 @@ class Solution:
                 return False
             seen.add(curr_ss)
             sum_square = curr_ss
-
-
-"""
-curr_ss = 82
-n = 19
-
-sum_square = 1^2 + 9^2 = 82
-
-
-"""
-        
+    
+    # Time: O(1), Space: O(1)
