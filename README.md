@@ -15,6 +15,7 @@
 | [0053-maximum-subarray](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0057-insert-interval) |
+| [0066-plus-one](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0075-sort-colors) |
 | [0079-word-search](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0088-merge-sorted-array) |
@@ -192,6 +193,7 @@
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0012-integer-to-roman) |
+| [0066-plus-one](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
