@@ -7,4 +7,5 @@ class Solution:
             if n == '1':
                 count += 1
         return count
-        
+
+    # Time: O(b), Space: O(b)
