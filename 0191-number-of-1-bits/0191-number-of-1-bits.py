@@ -1,11 +1,10 @@
 class Solution:
     def hammingWeight(self, n: int) -> int:
-        binary_string = bin(n) # '0b101010'
-        bits = binary_string[2:]    # '101010'
-        count = 0
-        for n in bits:
-            if n == '1':
-                count += 1
-        return count
+        ans = 0
 
-    # Time: O(b), Space: O(b)
+        while n != 0:
+            ans += 1
+            n = n & (n-1)
+
+        return ans
+        # Time: O(b), Space: O(1)
