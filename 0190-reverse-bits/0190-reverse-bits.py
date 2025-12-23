@@ -9,4 +9,5 @@ class Solution:
             n = n >> 1
 
         return res
+        # Time: O(1), Space: O(1)
         
