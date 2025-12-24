@@ -10,4 +10,4 @@ class Solution:
                 stack.pop()
         
         return len(stack)
-        
+        # Time: O(n log n), Space: O(n)
