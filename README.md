@@ -40,6 +40,7 @@
 | [0907-koko-eating-bananas](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0907-koko-eating-bananas) |
 | [1036-rotting-oranges](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1036-rotting-oranges) |
 | [1046-last-stone-weight](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1046-last-stone-weight) |
+| [1480-running-sum-of-1d-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1483-rank-teams-by-votes](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1483-rank-teams-by-votes) |
 | [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
 | [3202-high-access-employees](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3202-high-access-employees) |
@@ -181,6 +182,7 @@
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0238-product-of-array-except-self) |
+| [1480-running-sum-of-1d-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3432-count-partitions-with-even-sum-difference) |
 ## Counting
