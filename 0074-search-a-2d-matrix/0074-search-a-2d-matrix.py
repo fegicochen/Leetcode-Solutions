@@ -33,4 +33,4 @@ class Solution:
         
         return False
 
-        # Time: O(log(m * n)), Space: O(1)
+        # Time: O(log(m) + log(n)), Space: O(1)
