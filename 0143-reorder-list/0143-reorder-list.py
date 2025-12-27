@@ -29,6 +29,8 @@ class Solution:
             second.next = tmp1
             first = tmp1
             second = tmp2
+        
+        # Time: O(n), Space: O(1)
 
         
 
