@@ -20,3 +20,4 @@ class Solution:
         prev.next = remove.next
 
         return dummy.next
+        # Time: O(n), Space: O(1)
