@@ -32,3 +32,4 @@ class Solution:
             random_curr = random_curr.next
         
         return copy.next
+        # Time: O(n), Space: O(n)
