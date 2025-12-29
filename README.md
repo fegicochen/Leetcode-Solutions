@@ -123,6 +123,7 @@
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0128-longest-consecutive-sequence](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0133-clone-graph) |
+| [0138-copy-list-with-random-pointer](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0146-lru-cache) |
 | [0202-happy-number](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0202-happy-number) |
@@ -273,6 +274,7 @@
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0138-copy-list-with-random-pointer](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0143-reorder-list) |
 | [0146-lru-cache](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0146-lru-cache) |
