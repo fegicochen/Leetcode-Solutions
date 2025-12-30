@@ -22,13 +22,14 @@ class Solution:
 
             cur.next = ListNode(s)
             cur = cur.next
-            
+
             if l1:
                 l1 = l1.next
             if l2:
                 l2 = l2.next
         
         return dummy.next
+        # Time: O(n), Space: O(1)
 
 
         
