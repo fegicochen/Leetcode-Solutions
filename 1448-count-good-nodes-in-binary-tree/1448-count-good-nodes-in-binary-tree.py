@@ -21,3 +21,4 @@ class Solution:
         
         return dfs(root, root.val)
         
+        # Time: O(n), Space: O(h)
