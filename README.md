@@ -65,6 +65,7 @@
 | [0310-minimum-height-trees](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0310-minimum-height-trees) |
 | [0572-subtree-of-another-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0572-subtree-of-another-tree) |
 | [0733-flood-fill](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0733-flood-fill) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -80,6 +81,7 @@
 | [0542-01-matrix](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0733-flood-fill) |
 | [1036-rotting-oranges](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1036-rotting-oranges) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Union Find
 |  |
 | ------- |
@@ -302,6 +304,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0572-subtree-of-another-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0703-kth-largest-element-in-a-stream) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -316,6 +319,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0572-subtree-of-another-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0703-kth-largest-element-in-a-stream) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Binary Search
 |  |
 | ------- |
