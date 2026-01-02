@@ -16,9 +16,7 @@ class Solution:
             res.append(coord)
         
         return res
-        
-
-
+        # Time: O(n + k log n), Space: O(n)
         
         
 
