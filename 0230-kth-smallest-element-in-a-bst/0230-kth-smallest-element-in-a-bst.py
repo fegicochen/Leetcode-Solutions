@@ -21,5 +21,6 @@ class Solution:
         in_order(root)
         
         return val[0]
+        # Time: O(n), Space: O(h)
 
         
