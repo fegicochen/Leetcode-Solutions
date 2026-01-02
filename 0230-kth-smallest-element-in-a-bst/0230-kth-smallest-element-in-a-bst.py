@@ -10,12 +10,15 @@ class Solution:
         val = [-1]
         def in_order(node):
             if not node:
-                return -1
+                return
             
             in_order(node.left)
+
             count[0] += 1
             if count[0] == k:
                 val[0] = node.val
+                return
+
             in_order(node.right)
         
         in_order(root)
