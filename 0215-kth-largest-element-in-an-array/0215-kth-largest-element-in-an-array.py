@@ -8,6 +8,6 @@ class Solution:
                 heapq.heappop(heap)
         
         return heap[0]
-        # Time: O(n log k), Space: O(n)
+        # Time: O(n log k), Space: O(k)
 
         
