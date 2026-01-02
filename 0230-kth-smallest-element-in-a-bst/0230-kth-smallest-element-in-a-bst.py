@@ -12,11 +12,11 @@ class Solution:
             if not node:
                 return -1
             
-            left = in_order(node.left)
+            in_order(node.left)
             count[0] += 1
             if count[0] == k:
                 val[0] = node.val
-            right = in_order(node.right)
+            in_order(node.right)
         
         in_order(root)
         
