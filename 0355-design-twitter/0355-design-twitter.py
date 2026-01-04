@@ -30,6 +30,7 @@ class Twitter:
                 heapq.heappush(minHeap, [count, tweetID, followeeID, index - 1])
         
         return res
+        # Time: O(n log n), Space: O(N * m + N ∗ M + n)
 
 
 
