@@ -1,26 +1,23 @@
 class Solution:
     def permute(self, nums: List[int]) -> List[List[int]]:
-        res, sol = [], []
-        N = len(nums)
+        n = len(nums)
+        ans, sol = [], []
 
-        def backtrack(remaining):
-            if len(sol) == N:
-                res.append(sol.copy())
+        def backtrack():
+            if len(sol) == n:
+                ans.append(sol[:])
                 return
 
             # iterate over indices
-            for i in range(len(remaining)):
-                x = remaining[i]
-                sol.append(x)
+            for x in nums:
+                if x not in sol:
+                    sol.append(x)
+                    backtrack()
+                    sol.pop()
 
-                next_remaining = remaining[:i] + remaining[i + 1:]
-                backtrack(next_remaining)
-
-                sol.pop()
+        backtrack()
         
-        backtrack(nums)
-        
-        return res
-
+        return ans
+        # Time: O(n!), Space: O(n)
 
         
