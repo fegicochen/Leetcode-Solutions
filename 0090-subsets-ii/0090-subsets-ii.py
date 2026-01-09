@@ -6,8 +6,7 @@ class Solution:
 
         def backtrack(i):
             if i == n:
-                if sol not in res:
-                    res.append(sol.copy())
+                res.append(sol.copy())
                 return
 
             
@@ -15,6 +14,8 @@ class Solution:
             backtrack(i + 1)
             sol.pop()
 
+            while i + 1 < n and nums[i] == nums[i + 1]:
+                i += 1
             backtrack(i + 1)
         
         backtrack(0)
