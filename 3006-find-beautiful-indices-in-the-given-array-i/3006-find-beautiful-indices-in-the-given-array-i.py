@@ -18,15 +18,16 @@ class Solution:
         b_pointer = 0
 
         while a_pointer < len(a_idx) and b_pointer < len(b_idx):
-            if b_idx[b_pointer] < a_idx[a_pointer] - k:
+            if a_idx[a_pointer] - k > b_idx[b_pointer]:
                 b_pointer += 1
-            elif b_idx[b_pointer] > a_idx[a_pointer] + k:
+            elif a_idx[a_pointer] + k < b_idx[b_pointer]:
                 a_pointer += 1
             else:
                 ans.append(a_idx[a_pointer])
                 a_pointer += 1
         
         return ans
+        # Time: O(), Space: O()
 
 
 
