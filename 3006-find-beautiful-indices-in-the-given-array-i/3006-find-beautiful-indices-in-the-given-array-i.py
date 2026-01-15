@@ -27,7 +27,7 @@ class Solution:
                 a_pointer += 1
         
         return ans
-        # Time: O(), Space: O()
+        # Time: O(n*m + n*p), Space: O(n)
 
 
 
