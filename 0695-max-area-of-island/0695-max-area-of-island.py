@@ -25,6 +25,7 @@ class Solution:
                     cur[0] = 0
 
         return best[0]
+        # Time: O(n*m), Space:O(n*m)
                 
                     
         
