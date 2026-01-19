@@ -3,31 +3,37 @@ class Solution:
         ROWS, COLS = len(heights), len(heights[0])
         pac, atl = set(), set()
 
-        def dfs(r, c, visit, prevHeight):
-            if (r,c) in visit or r < 0 or r >= ROWS or c < 0 or c >= COLS or heights[r][c] < prevHeight:
+        def dfs(r, c, visited, prevHeight):
+            if r < 0 or r >= ROWS or c < 0 or c >= COLS:
                 return
 
-            visit.add((r,c))
+            if (r,c) in visited:
+                return
 
-            dfs(r + 1, c, visit, heights[r][c])
-            dfs(r - 1, c, visit, heights[r][c])
-            dfs(r, c + 1, visit, heights[r][c])
-            dfs(r, c - 1, visit, heights[r][c])
+            if heights[r][c] < prevHeight:
+                return
+
+            visited.add((r,c))
+            h = heights[r][c]
+
+            dfs(r + 1, c, visited, h)
+            dfs(r - 1, c, visited, h)
+            dfs(r, c + 1, visited, h)
+            dfs(r, c - 1, visited, h)
 
 
         for c in range(COLS):
-            dfs(0, c, pac, heights[0][c])
-            dfs(ROWS - 1, c, atl, heights[ROWS - 1][c])
+            dfs(0, c, pac, -1)
+            dfs(ROWS - 1, c, atl, -1)
         
         for r in range(ROWS):
-            dfs(r, 0, pac, heights[r][0])
-            dfs(r, COLS - 1, atl, heights[r][COLS - 1])
+            dfs(r, 0, pac, -1)
+            dfs(r, COLS - 1, atl, -1)
         
         result = []
 
-        for coord in pac:
-            if coord in atl:
-                result.append(coord)
+        for coord in (pac & atl):
+            result.append(coord)
         
         return result
 
