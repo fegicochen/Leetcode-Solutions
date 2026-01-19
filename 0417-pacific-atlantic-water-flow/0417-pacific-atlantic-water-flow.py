@@ -21,7 +21,6 @@ class Solution:
             dfs(r, c + 1, visited, h)
             dfs(r, c - 1, visited, h)
 
-
         for c in range(COLS):
             dfs(0, c, pac, -1)
             dfs(ROWS - 1, c, atl, -1)
@@ -32,10 +31,8 @@ class Solution:
         
         result = []
 
-        for coord in (pac & atl):
-            result.append(coord)
+        for r, c in (pac & atl):
+            result.append([r,c])
         
         return result
-
-
-
+        # Time: O(m * n), Space: O(m * n)
