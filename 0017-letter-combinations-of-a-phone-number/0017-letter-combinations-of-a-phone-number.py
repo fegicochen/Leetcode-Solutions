@@ -17,9 +17,4 @@ class Solution:
         backtrack(0)
 
         return ans
-            
-
-
-
-
-        
+        # Time: O(n * 4^n), Space: O(n)
