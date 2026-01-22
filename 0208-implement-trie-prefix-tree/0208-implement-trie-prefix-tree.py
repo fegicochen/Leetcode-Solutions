@@ -22,9 +22,7 @@ class Trie:
                 return False
             d = d[c]
 
-        if '.' in d:
-            return True
-        return False
+        return '.' in d
         
     def startsWith(self, prefix: str) -> bool:
         d = self.trie
