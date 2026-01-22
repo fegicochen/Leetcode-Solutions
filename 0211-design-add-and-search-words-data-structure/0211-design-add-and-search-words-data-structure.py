@@ -13,6 +13,7 @@ class WordDictionary:
             d = d[c]
         
         d['-'] = '-'
+        # Time: O(l), Space: O(l)
         
 
     def search(self, word: str) -> bool:
@@ -35,6 +36,7 @@ class WordDictionary:
             return '-' in d
         
         return dfs(0, self.trie)
+        # Time: O(n), Space: O(l)
 
 
 # Your WordDictionary object will be instantiated and called as such:
