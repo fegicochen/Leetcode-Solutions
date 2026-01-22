@@ -150,6 +150,7 @@
 | [0141-linked-list-cycle](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0146-lru-cache) |
 | [0202-happy-number](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0202-happy-number) |
+| [0208-implement-trie-prefix-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
 | [0217-contains-duplicate](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0268-missing-number) |
@@ -197,6 +198,7 @@
 | [0067-add-binary](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0067-add-binary) |
 | [0079-word-search](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0131-palindrome-partitioning) |
+| [0208-implement-trie-prefix-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
@@ -301,6 +303,7 @@
 | ------- |
 | [0146-lru-cache](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0155-min-stack) |
+| [0208-implement-trie-prefix-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
 | [0232-implement-queue-using-stacks](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0232-implement-queue-using-stacks) |
 | [0355-design-twitter](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0355-design-twitter) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0703-kth-largest-element-in-a-stream) |
@@ -475,4 +478,8 @@
 |  |
 | ------- |
 | [0695-max-area-of-island](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0695-max-area-of-island) |
+## Trie
+|  |
+| ------- |
+| [0208-implement-trie-prefix-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
 <!---LeetCode Topics End-->
