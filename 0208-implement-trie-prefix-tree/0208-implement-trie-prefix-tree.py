@@ -13,6 +13,7 @@ class Trie:
             d = d[c]
 
         d['.'] = '.'
+        # Time: O(n), Space: O(n)
 
     def search(self, word: str) -> bool:
         d = self.trie
@@ -23,6 +24,8 @@ class Trie:
             d = d[c]
 
         return '.' in d
+        # Time: O(n), Space: O(1)
+        
         
     def startsWith(self, prefix: str) -> bool:
         d = self.trie
@@ -33,6 +36,7 @@ class Trie:
             d = d[c]
 
         return True
+        # Time: O(n), Space: O(1)
         
 
 # Your Trie object will be instantiated and called as such:
