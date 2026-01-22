@@ -1,27 +1,42 @@
 class Trie:
 
     def __init__(self):
-        self.trie = set()
+        self.trie = {}
         
 
     def insert(self, word: str) -> None:
-        self.trie.add(word)
-        
+        d = self.trie
+
+        for c in word:
+            if c not in d:
+                d[c] = {}
+            d = d[c]
+
+        d['.'] = '.'
 
     def search(self, word: str) -> bool:
-        if word in self.trie:
-            return True
-        else:
-            return False
-        
+        d = self.trie
 
-    def startsWith(self, prefix: str) -> bool:
-        n = len(prefix)
-        for word in self.trie:
-            if word[:n] == prefix:
-                return True
+        for c in word:
+            if c not in d:
+                return False
+            d = d[c]
+
+        if '.' in d:
+            return True
         return False
         
+    def startsWith(self, prefix: str) -> bool:
+        d = self.trie
+
+        for c in prefix:
+            if c not in d:
+                return False
+            d = d[c]
+
+        return True
+        
+
 # Your Trie object will be instantiated and called as such:
 # obj = Trie()
 # obj.insert(word)
