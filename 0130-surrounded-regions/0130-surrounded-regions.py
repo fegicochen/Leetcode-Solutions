@@ -33,5 +33,4 @@ class Solution:
             for j in range(1, COLS - 1):
                 if board[i][j] == 'O' and (i, j) not in visited:
                     board[i][j] = 'X'
-
-        
+        # Time: O(m * n), Space: O(m * n)
