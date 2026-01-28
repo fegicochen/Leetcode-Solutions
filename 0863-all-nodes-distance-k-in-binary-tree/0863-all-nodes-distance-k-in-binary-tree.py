@@ -8,6 +8,7 @@
 class Solution:
     def distanceK(self, root: TreeNode, target: TreeNode, k: int) -> List[int]:
         g = defaultdict(list)
+
         def dfs(node):
             if not node:
                 return
@@ -19,10 +20,12 @@ class Solution:
                 g[node.val].append(node.right.val)
                 g[node.right.val].append(node.val)
                 dfs(node.right)
+
         dfs(root)
 
         q = deque([target.val])
         seen = set([target.val])
+
         while q and k > 0:
             size = len(q)
             for _ in range(size):
@@ -32,5 +35,6 @@ class Solution:
                         q.append(nei)
                         seen.add(nei)
             k -= 1
+            
         return list(q)
         
