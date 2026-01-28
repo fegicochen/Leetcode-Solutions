@@ -21,16 +21,16 @@ class Solution:
                 dfs(node.right)
         dfs(root)
 
-        seen = set()
         q = deque([target.val])
+        seen = set([target.val])
         while q and k > 0:
             size = len(q)
             for _ in range(size):
                 val = q.popleft()
-                seen.add(val)
                 for nei in g[val]:
                     if nei not in seen:
                         q.append(nei)
+                        seen.add(nei)
             k -= 1
         return list(q)
         
