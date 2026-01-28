@@ -35,6 +35,7 @@ class Solution:
                         q.append(nei)
                         seen.add(nei)
             k -= 1
-            
+
         return list(q)
+        # Time: O(n), Space: O(n)
         
