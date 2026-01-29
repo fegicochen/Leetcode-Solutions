@@ -24,5 +24,6 @@ class Solution:
                 heapq.heappush(min_heap, (node.next.val, i, node.next))
         
         return dummy.next
+        # Time: O(N log k), Space: O(k)
         
         
