@@ -224,6 +224,7 @@
 | [1023-time-based-key-value-store](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1023-time-based-key-value-store) |
 | [1108-defanging-an-ip-address](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1108-defanging-an-ip-address) |
 | [1483-rank-teams-by-votes](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1483-rank-teams-by-votes) |
+| [2483-minimum-penalty-for-a-shop](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2483-minimum-penalty-for-a-shop) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3202-high-access-employees](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3202-high-access-employees) |
 ## String Matching
@@ -237,6 +238,7 @@
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0238-product-of-array-except-self) |
 | [1480-running-sum-of-1d-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1480-running-sum-of-1d-array) |
+| [2483-minimum-penalty-for-a-shop](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2483-minimum-penalty-for-a-shop) |
 | [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
 | [3028-ant-on-the-boundary](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3028-ant-on-the-boundary) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3432-count-partitions-with-even-sum-difference) |
