@@ -1,29 +1,18 @@
 class Solution:
     def bestClosingTime(self, customers: str) -> int:
-        n = len(customers)
-        i = 0
-        best_i = 0
-        while i < n:
-            if customers[i] == 'Y':
-                best_i = i + 1
-                i += 1
+        best_index = 0
+        max_points = 0
+        curr_points = 0
+        for i, v in enumerate(customers):
+            if v == 'Y':
+                curr_points += 1
+                if curr_points > max_points:
+                    best_index = i + 1
+                    max_points = curr_points
             else:
-                count_y = 0
-                count_n = 0
-                j = i
-                while j < n:
-                    if customers[j] == 'N':
-                        count_n += 1
-                        j += 1
-                    else:
-                        count_y += 1
-                        if count_y > count_n:
-                            i = j
-                            best_i = i + 1
-                            break
-                        j += 1
-                    if j == n:
-                        return best_i
-                i += 1
-                
-        return best_i
+                curr_points -= 1
+        
+        return best_index
+
+
+        
