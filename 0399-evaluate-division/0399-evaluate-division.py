@@ -27,10 +27,7 @@ class Solution:
                 res.append(dfs(a, b, set()))
                 
         return res
-
-
-
-
+        # Time: O(Q * N), Space: O(N)
 
 """
 {a:(b, 2), b: (a, 1/2), b: (c, 3), c: (b, 1/3)}
