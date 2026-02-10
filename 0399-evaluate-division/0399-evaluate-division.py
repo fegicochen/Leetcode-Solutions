@@ -19,7 +19,6 @@ class Solution:
             
             return -1.0
 
-        
         res = []
         for a, b in queries:
             if a not in graph or b not in graph:
