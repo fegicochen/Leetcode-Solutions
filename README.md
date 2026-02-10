@@ -39,6 +39,7 @@
 | [0238-product-of-array-except-self](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
+| [0399-evaluate-division](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0399-evaluate-division) |
 | [0417-pacific-atlantic-water-flow](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0417-pacific-atlantic-water-flow) |
 | [0542-01-matrix](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0542-01-matrix) |
 | [0621-task-scheduler](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0621-task-scheduler) |
@@ -78,6 +79,7 @@
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0310-minimum-height-trees](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0310-minimum-height-trees) |
+| [0399-evaluate-division](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0399-evaluate-division) |
 | [0417-pacific-atlantic-water-flow](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0417-pacific-atlantic-water-flow) |
 | [0572-subtree-of-another-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0572-subtree-of-another-tree) |
 | [0684-redundant-connection](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0684-redundant-connection) |
@@ -99,6 +101,7 @@
 | [0210-course-schedule-ii](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0226-invert-binary-tree) |
 | [0310-minimum-height-trees](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0310-minimum-height-trees) |
+| [0399-evaluate-division](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0399-evaluate-division) |
 | [0417-pacific-atlantic-water-flow](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0417-pacific-atlantic-water-flow) |
 | [0542-01-matrix](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0542-01-matrix) |
 | [0684-redundant-connection](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0684-redundant-connection) |
@@ -215,6 +218,7 @@
 | [0242-valid-anagram](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
+| [0399-evaluate-division](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0399-evaluate-division) |
 | [0409-longest-palindrome](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -500,6 +504,7 @@
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0130-surrounded-regions) |
+| [0399-evaluate-division](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0399-evaluate-division) |
 | [0684-redundant-connection](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0695-max-area-of-island) |
 ## Trie
@@ -511,9 +516,14 @@
 |  |
 | ------- |
 | [0210-course-schedule-ii](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0210-course-schedule-ii) |
+| [0399-evaluate-division](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0399-evaluate-division) |
 | [0684-redundant-connection](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0684-redundant-connection) |
 ## Merge Sort
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0023-merge-k-sorted-lists) |
+## Shortest Path
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0399-evaluate-division) |
 <!---LeetCode Topics End-->
