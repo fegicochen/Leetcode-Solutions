@@ -7,6 +7,7 @@ class Solution:
             anagrams[sorted_word].append(word)
         
         return list(anagrams.values())
+        # Time: O(n * k log k), Space: O(n * k)
 
 
 
