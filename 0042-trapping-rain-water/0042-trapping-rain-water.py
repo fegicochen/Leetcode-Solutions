@@ -22,3 +22,4 @@ class Solution:
                 total_water += water
         
         return total_water
+        # Time: O(n), Space: O(n)
