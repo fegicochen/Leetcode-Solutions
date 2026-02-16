@@ -22,9 +22,9 @@ class Solution:
                     return res
                 for j in range(len(word)):
                     pattern = word[:j] + "*" + word[j + 1:]
-                    for n in nei[pattern]:
-                        if n != word and n not in visit:
-                            q.append(n)
-                            visit.add(n)
+                    for neiWord in nei[pattern]:
+                        if neiWord != word and neiWord not in visit:
+                            q.append(neiWord)
+                            visit.add(neiWord)
             res += 1
         return 0
