@@ -28,4 +28,4 @@ class Solution:
                             visit.add(neiWord)
             res += 1
         return 0
-        # Time: O(n * m), Space: O(n * m)
+        # Time: O(n * m^2), Space: O(n * m^2)
