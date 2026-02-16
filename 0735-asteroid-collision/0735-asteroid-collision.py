@@ -4,17 +4,14 @@ class Solution:
             return []
         stack = [asteroids[0]]
         for i in range(1, len(asteroids)):
-            if stack and stack[-1] > 0 and asteroids[i] < 0:
-                while stack and stack[-1] > 0 and asteroids[i] < 0:
-                    if abs(stack[-1]) == abs(asteroids[i]):
-                        stack.pop()
-                        break
-                    elif abs(stack[-1]) > abs(asteroids[i]):
-                        break
-                    else:
-                        stack.pop()
+            while stack and stack[-1] > 0 and asteroids[i] < 0:
+                if abs(stack[-1]) == abs(asteroids[i]):
+                    stack.pop()
+                    break
+                elif abs(stack[-1]) > abs(asteroids[i]):
+                    break
                 else:
-                    stack.append(asteroids[i])
+                    stack.pop()
             else:
                 stack.append(asteroids[i])
         
