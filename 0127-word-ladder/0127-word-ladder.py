@@ -23,7 +23,7 @@ class Solution:
                 for j in range(len(word)):
                     pattern = word[:j] + "*" + word[j + 1:]
                     for neiWord in nei[pattern]:
-                        if neiWord != word and neiWord not in visit:
+                        if neiWord not in visit:
                             q.append(neiWord)
                             visit.add(neiWord)
             res += 1
