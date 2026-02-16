@@ -1,19 +1,22 @@
 class Solution:
     def asteroidCollision(self, asteroids: List[int]) -> List[int]:
-        stack = []
-
-        for a in asteroids:
-            while stack and stack[-1] > 0 and a < 0:
-                if stack[-1] < -a:
-                    stack.pop()
-                    continue
-                elif stack[-1] == -a:
-                    stack.pop()
-                    break
+        if not asteroids:
+            return []
+        stack = [asteroids[0]]
+        for i in range(1, len(asteroids)):
+            if stack and stack[-1] > 0 and asteroids[i] < 0:
+                while stack and stack[-1] > 0 and asteroids[i] < 0:
+                    if abs(stack[-1]) == abs(asteroids[i]):
+                        stack.pop()
+                        break
+                    elif abs(stack[-1]) > abs(asteroids[i]):
+                        break
+                    else:
+                        stack.pop()
                 else:
-                    break
+                    stack.append(asteroids[i])
             else:
-                stack.append(a)
+                stack.append(asteroids[i])
         
         return stack
 
