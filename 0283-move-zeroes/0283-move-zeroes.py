@@ -15,6 +15,8 @@ class Solution:
             nums[l] = 0
             l += 1
         
+        # Time: O(n), Space: O(1)
+        
 
 
 
