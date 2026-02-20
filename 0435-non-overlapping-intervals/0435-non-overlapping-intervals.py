@@ -18,6 +18,7 @@ class Solution:
                 prev_end = intervals[j][1]
         
         return removed
+        # Time: O(n log n), Space: O(1)
 
 """
 Example 1:
