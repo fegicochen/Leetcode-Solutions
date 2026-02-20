@@ -1,19 +1,21 @@
 class Solution:
     def eraseOverlapIntervals(self, intervals: List[List[int]]) -> int:
-        # sort intervals
-        asc_intervals = sorted(intervals, key = lambda x: x[1])
-        print('asc_intervals:', asc_intervals)
+        if not intervals:
+            return 0
 
-        n = len(asc_intervals)
-        non_overlapping = [asc_intervals[0]]
+        # sort intervals
+        intervals.sort(key = lambda x: x[1])
+
+        n = len(intervals)
+        prev_end = intervals[0][1]
         removed = 0
 
         for j in range(1, n):
-            if asc_intervals[j][0] < non_overlapping[-1][1]:
+            if intervals[j][0] < prev_end:
                 removed += 1
                 continue
             else:
-                non_overlapping.append(asc_intervals[j])
+                prev_end = intervals[j][1]
         
         return removed
 
