@@ -1,7 +1,30 @@
 class Solution:
     def isPalindrome(self, s: str) -> bool:
-        cleaned_s = ''.join(c for c in s if c.isalnum()).lower()
-        return cleaned_s == cleaned_s[::-1]
+        l, r = 0, len(s) - 1
+
+        while l < r:
+            while l < r and not s[l].isalnum():
+                l += 1
+            while l < r and not s[r].isalnum():
+                r -= 1
+            
+            if s[l].lower() == s[r].lower():
+                l += 1
+                r -= 1
+            else:
+                return False
+
+        return True
+        # Time: O(n), Space: O(1)
+
+"""
+Input: s = "race car"
+            l      r
+Output: false
+
+
+"""
+
 
         
         
