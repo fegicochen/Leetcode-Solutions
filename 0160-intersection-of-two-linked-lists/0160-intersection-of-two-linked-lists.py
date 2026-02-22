@@ -6,21 +6,33 @@
 
 class Solution:
     def getIntersectionNode(self, headA: ListNode, headB: ListNode) -> Optional[ListNode]:
-        seen = set()
+        if not headA or not headB:
+            return None
+        
+        def get_length(node):
+            length = 0
+            while node:
+                length += 1
+                node = node.next
+            return length
 
-        curA = headA
-        while curA:
-            seen.add(curA)
-            curA = curA.next
+        lenA, lenB = get_length(headA), get_length(headB)
+        
+        currA, currB = headA, headB
+        if lenA < lenB:
+            for i in range(lenB - lenA):
+                currB = currB.next
+        elif lenB < lenA:
+            for i in range(lenA - lenB):
+                currA = currA.next
+        
+        while currA != currB:
+            currA = currA.next
+            currB = currB.next
+        
+        return currA
 
-        curB = headB
-        while curB:
-            if curB in seen:
-                return curB
-            curB = curB.next
-
-        return None
-        # Time: O(m + n), Space: O(n)
+        # Time: O(m + n), Space: O(1)
 
 
 
