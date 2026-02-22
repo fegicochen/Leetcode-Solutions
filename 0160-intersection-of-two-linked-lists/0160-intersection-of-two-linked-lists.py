@@ -17,10 +17,10 @@ class Solution:
         while curB:
             if curB in seen:
                 return curB
-            seen.add(curB)
             curB = curB.next
 
         return None
+        # Time: O(m + n), Space: O(n)
 
 
 
