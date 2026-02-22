@@ -6,9 +6,6 @@
 
 class Solution:
     def getIntersectionNode(self, headA: ListNode, headB: ListNode) -> Optional[ListNode]:
-        if not headA or not headB:
-            return None
-        
         def get_length(node):
             length = 0
             while node:
@@ -22,7 +19,7 @@ class Solution:
         if lenA < lenB:
             for i in range(lenB - lenA):
                 currB = currB.next
-        elif lenB < lenA:
+        else:
             for i in range(lenA - lenB):
                 currA = currA.next
         
