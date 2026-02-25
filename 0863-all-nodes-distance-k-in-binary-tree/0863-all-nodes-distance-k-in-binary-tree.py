@@ -7,35 +7,74 @@
 
 class Solution:
     def distanceK(self, root: TreeNode, target: TreeNode, k: int) -> List[int]:
-        g = defaultdict(list)
+                # handle empty tree
+        if root is None:
+            return []  # no nodes to return
 
-        def dfs(node):
-            if not node:
-                return
-            if node.left:
-                g[node.val].append(node.left.val)
-                g[node.left.val].append(node.val)
-                dfs(node.left)
-            if node.right:
-                g[node.val].append(node.right.val)
-                g[node.right.val].append(node.val)
-                dfs(node.right)
+        path = []  # will store nodes from root -> target
 
-        dfs(root)
+        def find_path(node):
+            # if we fell off the tree, target isn't here
+            if node is None:
+                return False  # not found
 
-        q = deque([target.val])
-        seen = set([target.val])
+            path.append(node)  # choose: put this node on the current path
 
-        while q and k > 0:
-            size = len(q)
-            for _ in range(size):
-                val = q.popleft()
-                for nei in g[val]:
-                    if nei not in seen:
-                        q.append(nei)
-                        seen.add(nei)
-            k -= 1
+            # if this is the target, we're done
+            if node == target:
+                return True  # found target
 
-        return list(q)
-        # Time: O(n), Space: O(n)
-        
+            # search left subtree
+            if find_path(node.left):
+                return True  # found in left
+
+            # search right subtree
+            if find_path(node.right):
+                return True  # found in right
+
+            path.pop()  # undo choice: target not in this branch
+            return False  # not found here
+
+        find_path(root)  # populate path
+
+        result = []  # store answer values
+
+        def collect_k_down(node, dist, blocker):
+            # stop if out of bounds
+            if node is None:
+                return  # nothing to do
+
+            # stop if this is the blocked subtree
+            if node == blocker:
+                return  # do not traverse into blocked node
+
+            # if we've reached required distance, collect value
+            if dist == 0:
+                result.append(node.val)  # this node is exactly dist away
+                return  # no need to go deeper
+
+            # otherwise, keep going down
+            collect_k_down(node.left, dist - 1, blocker)  # go left
+            collect_k_down(node.right, dist - 1, blocker)  # go right
+
+        # walk from target back up toward root using the path list
+        # j = 0 means path[-1] (target), j = 1 means parent(target), etc.
+        j = 0  # distance from target going upward
+        while j < len(path):
+            node = path[len(path) - 1 - j]  # current ancestor node
+            remaining = k - j  # how far down we still need to go from this ancestor
+
+            # if remaining distance is negative, ancestors above are too far
+            if remaining < 0:
+                break  # no more possible contributions
+
+            # blocker is the node we came from (toward target), so we don't go back into it
+            blocker = None  # default: no blocker
+            if j > 0:
+                blocker = path[len(path) - j]  # the child on the path toward target
+
+            collect_k_down(node, remaining, blocker)  # collect nodes in allowed subtree
+
+            j += 1  # move one ancestor up
+
+        return result  # return collected values
