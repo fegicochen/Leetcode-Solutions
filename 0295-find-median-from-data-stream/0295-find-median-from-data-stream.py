@@ -1,53 +1,40 @@
-import heapq
+"""
+addNum:
+add num
+sort arr
+
+[2,3,4,5]
+ l     r
+find median:
+ 0, 2    0+2/2 = 1
+ 0, 3     0+3/2 = 1
+
+ if 3(r) mod 2 == 1:
+    0+3/2 = 1, arr[1]
+    1 + 1 = 2, arr[2]
+    return low_med + high_med/2 
+
+
+"""
+
 class MedianFinder:
-    """
-    min_heap = [-1] everything bigger than max_heap
-    max_heap = [-2] everything strictly smaller than min_heap
-    [-1,-2,-3,-4,-5]
 
-addnum:
-    add to min heap
-    pop min heap
-    add to max heap
-
-    if len max_heap == len min_heap + 2:
-        pop max heap
-        push min heap
-
-find median
-    case 1:   
-        if len(min_heap) == len(max_heap):
-            return pop both, add and / 2
-    case 2:
-        if len(max_heap) == len(min_heap) + 1:
-            return top of max heap
-
-    """
     def __init__(self):
-        self.min_heap = []
-        self.max_heap = []
-
+        self.arr = []
+        
     def addNum(self, num: int) -> None:
-        heapq.heappush(self.min_heap, num)
-        min_val = heapq.heappop(self.min_heap)
-        heapq.heappush(self.max_heap, -min_val)
+        self.arr.append(num)
+        self.arr.sort()
 
-        if len(self.max_heap) == len(self.min_heap) + 2:
-            max_val = -heapq.heappop(self.max_heap)
-            heapq.heappush(self.min_heap, max_val)
-        
-        # Time: O(log n)
-  
     def findMedian(self) -> float:
-        if len(self.min_heap) == len(self.max_heap):
-            min_val = self.min_heap[0]
-            max_val = -self.max_heap[0]
-            median = (max_val + min_val)/2
-            return median
-        elif len(self.max_heap) == len(self.min_heap) + 1:
-            return -self.max_heap[0]
-        
-        # Time: O(1)
+        l, r = 0, len(self.arr) - 1
+        if r % 2 == 1:
+            low_idx = (l + r) // 2
+            hi_idx = (l + r) // 2 + 1
+            return (self.arr[low_idx] + self.arr[hi_idx]) / 2
+        else:
+            median_idx = (l + r) // 2
+            return self.arr[median_idx]
 
 # Your MedianFinder object will be instantiated and called as such:
 # obj = MedianFinder()
