@@ -25,6 +25,8 @@ class MedianFinder:
     def addNum(self, num: int) -> None:
         self.arr.append(num)
         self.arr.sort()
+    
+    # Time: O(n log n)
 
     def findMedian(self) -> float:
         l, r = 0, len(self.arr) - 1
@@ -35,6 +37,7 @@ class MedianFinder:
         else:
             median_idx = (l + r) // 2
             return self.arr[median_idx]
+    # Time: O(1)
 
 # Your MedianFinder object will be instantiated and called as such:
 # obj = MedianFinder()
