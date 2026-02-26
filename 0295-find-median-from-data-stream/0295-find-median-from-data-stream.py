@@ -35,6 +35,8 @@ find median
         if len(self.max_heap) == len(self.min_heap) + 2:
             max_val = -heapq.heappop(self.max_heap)
             heapq.heappush(self.min_heap, max_val)
+        
+        # Time: O(log n)
   
     def findMedian(self) -> float:
         if len(self.min_heap) == len(self.max_heap):
@@ -44,6 +46,8 @@ find median
             return median
         elif len(self.max_heap) == len(self.min_heap) + 1:
             return -self.max_heap[0]
+        
+        # Time: O(1)
 
 # Your MedianFinder object will be instantiated and called as such:
 # obj = MedianFinder()
