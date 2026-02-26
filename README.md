@@ -146,6 +146,7 @@
 | [0217-contains-duplicate](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0268-missing-number) |
+| [0295-find-median-from-data-stream](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0435-non-overlapping-intervals](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0435-non-overlapping-intervals) |
 | [0621-task-scheduler](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0621-task-scheduler) |
@@ -209,6 +210,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0283-move-zeroes) |
+| [0295-find-median-from-data-stream](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0295-find-median-from-data-stream) |
 | [0443-string-compression](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0567-permutation-in-string) |
 | [0908-middle-of-the-linked-list](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0908-middle-of-the-linked-list) |
@@ -350,6 +352,7 @@
 | [0208-implement-trie-prefix-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0232-implement-queue-using-stacks](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0232-implement-queue-using-stacks) |
+| [0295-find-median-from-data-stream](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0295-find-median-from-data-stream) |
 | [0355-design-twitter](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0355-design-twitter) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1023-time-based-key-value-store](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1023-time-based-key-value-store) |
@@ -468,6 +471,7 @@
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
+| [0295-find-median-from-data-stream](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0355-design-twitter) |
 | [0621-task-scheduler](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0621-task-scheduler) |
@@ -512,6 +516,7 @@
 ## Data Stream
 |  |
 | ------- |
+| [0295-find-median-from-data-stream](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0295-find-median-from-data-stream) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Monotonic Stack
 |  |
