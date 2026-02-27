@@ -2,10 +2,8 @@ from collections import Counter
 import heapq
 class Solution:
     def topKFrequent(self, words: List[str], k: int) -> List[str]:
-        Freqs = collections.Counter(words)
-        return heapq.nsmallest(k, Freqs,
-            key=lambda word:(~Freqs[word], word)
-        )
+        count = Counter(words)
+        return heapq.nsmallest(k, count.keys(), key=lambda word:(-count[word], word))
 
 """
 [-2,i, -2]
