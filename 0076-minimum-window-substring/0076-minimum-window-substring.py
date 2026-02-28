@@ -32,3 +32,4 @@ class Solution:
         
         l, r = res
         return s[l:r+1] if resLen != float('inf') else ''
+        # Time: O(n), Space: O(n)
