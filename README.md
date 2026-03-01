@@ -93,6 +93,7 @@
 | [0684-redundant-connection](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0743-network-delay-time) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Breadth-First Search
@@ -116,6 +117,7 @@
 | [0684-redundant-connection](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0743-network-delay-time) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [1036-rotting-oranges](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1036-rotting-oranges) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -491,6 +493,7 @@
 | [0621-task-scheduler](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0621-task-scheduler) |
 | [0692-top-k-frequent-words](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0692-top-k-frequent-words) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0743-network-delay-time](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0743-network-delay-time) |
 | [0973-k-closest-points-to-origin](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1046-last-stone-weight) |
 | [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
@@ -569,6 +572,7 @@
 | [0210-course-schedule-ii](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0210-course-schedule-ii) |
 | [0399-evaluate-division](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0399-evaluate-division) |
 | [0684-redundant-connection](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0684-redundant-connection) |
+| [0743-network-delay-time](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0743-network-delay-time) |
 ## Merge Sort
 |  |
 | ------- |
@@ -577,6 +581,7 @@
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0399-evaluate-division) |
+| [0743-network-delay-time](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0743-network-delay-time) |
 ## Ordered Set
 |  |
 | ------- |
