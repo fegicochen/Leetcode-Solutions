@@ -24,5 +24,5 @@ class Solution:
             return max(min_times.values())
         
         return -1
-        # Time: O(), Space: O()
+        # Time: O(E log V), Space: O(V + E)
         
