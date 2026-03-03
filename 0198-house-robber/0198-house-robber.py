@@ -7,3 +7,4 @@ class Solution:
             rob1 = rob2
             rob2 = temp
         return rob2
+        # Time: O(n), Space: O(1)
