@@ -13,5 +13,5 @@ class Solution:
             
             return rob2
         
-        return max(helper(nums[1:]), helper(nums[:len(nums) - 1]))
+        return max(helper(nums[1:]), helper(nums[:-1]))
         # Time: O(n), Space: O(1)
