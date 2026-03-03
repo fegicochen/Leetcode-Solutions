@@ -1,30 +1,9 @@
 class Solution:
     def rob(self, nums: List[int]) -> int:
-        memo = {}
+        rob1, rob2 = 0, 0
 
-        def dfs(i):
-            if i in memo:
-                return memo[i]
-
-            if i >= len(nums):
-                return 0
-            
-            memo[i] = max(nums[i] + dfs(i + 2), dfs(i + 1))
-            return memo[i]
-        
-        return dfs(0)
-
-
-
-
-
-
-"""
-Input: nums = [2,7,9,3,1]
-Output: 12
-
-2 + 
-"""
-
-
-        
+        for n in nums:
+            temp = max(n + rob1, rob2)
+            rob1 = rob2
+            rob2 = temp
+        return rob2
