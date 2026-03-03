@@ -35,6 +35,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0198-house-robber](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
@@ -337,6 +338,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0131-palindrome-partitioning](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0139-word-break) |
+| [0198-house-robber](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0198-house-robber) |
 | [0338-counting-bits](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0338-counting-bits) |
 | [0435-non-overlapping-intervals](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0435-non-overlapping-intervals) |
 | [0542-01-matrix](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0542-01-matrix) |
