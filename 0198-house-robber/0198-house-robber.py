@@ -10,7 +10,7 @@ class Solution:
                 return 0
             
             memo[i] = max(nums[i] + dfs(i + 2), dfs(i + 1))
-            return max(nums[i] + dfs(i + 2), dfs(i + 1))
+            return memo[i]
         
         return dfs(0)
 
