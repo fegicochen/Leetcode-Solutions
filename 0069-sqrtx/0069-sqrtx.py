@@ -14,6 +14,7 @@ class Solution:
                 l = m + 1
         
         return r
+        # Time: O(log n), Space: O(1)
 
 
 
