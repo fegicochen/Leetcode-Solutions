@@ -18,4 +18,5 @@ class Solution:
                 l -= 1
                 r += 1
 
-        return p_strings     
+        return p_strings
+        # Time: O(n^2), Space: O(1) 
