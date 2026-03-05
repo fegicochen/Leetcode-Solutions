@@ -61,6 +61,7 @@
 | [0853-car-fleet](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0853-car-fleet) |
 | [0907-koko-eating-bananas](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0907-koko-eating-bananas) |
 | [0973-k-closest-points-to-origin](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0973-k-closest-points-to-origin) |
+| [0977-squares-of-a-sorted-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1036-rotting-oranges](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1036-rotting-oranges) |
 | [1046-last-stone-weight](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1046-last-stone-weight) |
 | [1480-running-sum-of-1d-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1480-running-sum-of-1d-array) |
@@ -161,6 +162,7 @@
 | [0692-top-k-frequent-words](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0692-top-k-frequent-words) |
 | [0853-car-fleet](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0973-k-closest-points-to-origin) |
+| [0977-squares-of-a-sorted-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1483-rank-teams-by-votes](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1483-rank-teams-by-votes) |
 | [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
 | [3075-maximize-happiness-of-selected-children](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3075-maximize-happiness-of-selected-children) |
@@ -227,6 +229,7 @@
 | [0567-permutation-in-string](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0647-palindromic-substrings) |
 | [0908-middle-of-the-linked-list](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0908-middle-of-the-linked-list) |
+| [0977-squares-of-a-sorted-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 ## String
