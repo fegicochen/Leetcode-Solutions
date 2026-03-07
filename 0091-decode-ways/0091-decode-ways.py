@@ -1,0 +1,30 @@
+class Solution:
+    def numDecodings(self, s: str) -> int:
+        dp = {len(s): 1}
+
+        def dfs(i):
+            if i in dp:
+                return dp[i]
+            
+            if s[i] == '0':
+                return 0
+            
+            res = dfs(i + 1)
+            if (i + 1) < len(s) and (s[i] == '1' or (s[i] == '2' and s[i + 1] in '0123456')):
+                res += dfs(i + 2)
+            
+            dp[i] = res
+            return res
+        
+        return dfs(0)
+
+
+"""
+Input: s = "226"
+
+Output: 3
+
+(2 26), "VF" (22 6), or "BBF" (2 2 6).
+
+"""
+        
