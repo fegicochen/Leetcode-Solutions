@@ -11,22 +11,16 @@ class Solution:
             
             if remaining_amount < 0:
                 return float('inf')
-
-            if remaining_amount > 0:
-                least = float('inf')
-                for c in coins:
-                    res = 1 + dfs(remaining_amount - c)
-                    least = min(res, least)
-                memo[remaining_amount] = least
-                return least
+                
+            least = float('inf')
+            for c in coins:
+                res = 1 + dfs(remaining_amount - c)
+                least = min(res, least)
+            memo[remaining_amount] = least
+            return least
 
         res = dfs(amount)
         if res == float('inf'):
             return -1
         else:
             return res
-
-
-
-
-        
