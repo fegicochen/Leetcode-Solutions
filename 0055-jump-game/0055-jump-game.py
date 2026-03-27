@@ -2,7 +2,7 @@ class Solution:
     def canJump(self, nums: List[int]) -> bool:
         if len(nums) == 1:
             return True
-            
+
         n = len(nums) - 1
         index = 0
         steps = nums[0]
@@ -13,6 +13,7 @@ class Solution:
             steps = max(steps - 1, nums[index])
         
         return False
+        # Time: O(n), Space: O(1)
 
 """
 Input: nums = [3,2,1,0,4]
