@@ -1,23 +1,20 @@
 class Solution:
     def maxSubArray(self, nums: List[int]) -> int:
-        cur = nums[0]
-        best = nums[0]
+        maxSub = nums[0]
+        curSum = 0
 
-        for n in nums[1:]:
-                cur = max(n, cur + n)
-                best = max(cur, best)
-                
-        return best
+        for n in nums:
+            if curSum < 0:
+                curSum = 0
+            curSum += n
+            maxSub = max(maxSub, curSum)
+        return maxSub
 
-        # Time: O(n), Space: O(1)
-
-        # [8,-19,5,-4,20]
-        #              ^
-        # cur = 21
-        # best = 21
-
-
-
-
-
+"""
+best = 6
+cur = 5  
+Input: nums = [-2,1,-3,4,-1,2,1,-5,4]
+                                   n
+Output: 6
+"""
         
