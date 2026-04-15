@@ -28,16 +28,4 @@ class Solution:
                 total += d
         
         return start
-
-            
-
-
-"""
-gas = [1,2,3,4,5], cost = [3,4,5,1,2]
-3
-
-tank = 8
-idx = 4
-
-
-"""
+        # Time: O(n), Space: O(n)
