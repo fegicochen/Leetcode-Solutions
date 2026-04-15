@@ -4,28 +4,15 @@ class Solution:
             return -1
 
         n = len(gas)
-        diff = [-1] * n
-
-        for i in range(n):
-            net = gas[i] - cost[i]
-            diff[i] = net
 
         total = 0
-        start = None
-        started = False
+        start = 0
 
-        for i, d in enumerate(diff):
-            if total + d < 0:
+        for i in range(n):
+            total += (gas[i] - cost[i])
+            if total < 0:
                 total = 0
-                started = False
-                continue
-            
-            if not started:
-                total += d
-                start = i
-                started = True
-            else:
-                total += d
+                start = i + 1
         
         return start
         # Time: O(n), Space: O(n)
