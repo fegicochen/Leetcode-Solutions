@@ -25,20 +25,4 @@ class Solution:
                     count[i] -= straights
         
         return True
-
-"""
-hand = [1,2,3,6,2,3,4,7,8], groupSize = 3
-[1,2,2,3,3,4,6,7,8]
-         i
-
-q = {2}
-seen = {0,1,3,}
-count = 2
-prev = 1
-curr = 2 
-
-{1:1,2:2,3:2,4:1,6:1,7:1,8:1}
-
-"""
-
-        
+        # Time: O(n log n), Space: O(n)
