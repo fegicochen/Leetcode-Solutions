@@ -12,17 +12,7 @@ class Solution:
             if i == cur_max:
                 res.append(cur_max - start + 1)
                 start = i + 1
-                
+
         return res
-
-            
-                
-
-"""
-s = "ababcbacadefegdehijhklij"
-                     i
-start = 0
-cur_max = 8
-res = []
-"""
+        # Time: O(n), Space: O(n)
         
