@@ -14,5 +14,5 @@ class Solution:
                 start = i + 1
 
         return res
-        # Time: O(n), Space: O(n)
+        # Time: O(n), Space: O(1)
         
