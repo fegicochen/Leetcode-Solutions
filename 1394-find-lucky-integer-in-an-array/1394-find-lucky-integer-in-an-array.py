@@ -1,11 +1,12 @@
 class Solution:
     def findLucky(self, arr: List[int]) -> int:
-        best = -1
-        count = Counter(arr)
+        freq = [0] * 501
 
-        for k, v in count.items():
-            if k == v:
-                best = max(k, best)
+        for num in arr:
+            freq[num] += 1
         
-        return best
-        # Time: O(n), Space: O(n)
+        for i in range(500, 0, -1):
+            if freq[i] == i:
+                return i
+        
+        return -1
