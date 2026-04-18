@@ -8,11 +8,4 @@ class Solution:
                 best = max(k, best)
         
         return best
-
-
-"""
-arr = [1,2,2,3,3,3]
-
-count = {1:1,2:2,3:3}
-"""
-        
+        # Time: O(n), Space: O(n)
