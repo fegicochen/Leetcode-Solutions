@@ -10,3 +10,4 @@ class Solution:
                 return i
         
         return -1
+        # Time: O(n), Space: O(1)
