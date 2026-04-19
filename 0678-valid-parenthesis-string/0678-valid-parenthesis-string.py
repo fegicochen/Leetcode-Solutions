@@ -12,7 +12,7 @@ class Solution:
             else:
                 leftMin -= 1
                 leftMax += 1
-                
+    
             if leftMin < 0:
                 leftMin = 0
             
@@ -23,3 +23,4 @@ class Solution:
             return True
         
         return False
+        # Time: O(n), Space: O(1)
