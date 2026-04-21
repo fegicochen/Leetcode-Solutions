@@ -4,11 +4,9 @@ class Solution:
         i = 0
         j = n
 
-        while j < len(nums):
-            res.append(nums[i])
-            res.append(nums[j])
-            i += 1
-            j += 1
+        for x, y in zip(nums[:n], nums[n:]):
+            res.append(x)
+            res.append(y)
         
         return res
         # Time: O(n), Space: O(n)
