@@ -70,6 +70,7 @@
 | [1036-rotting-oranges](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1036-rotting-oranges) |
 | [1046-last-stone-weight](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1046-last-stone-weight) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1394-find-lucky-integer-in-an-array) |
+| [1470-shuffle-the-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1483-rank-teams-by-votes](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1483-rank-teams-by-votes) |
 | [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
