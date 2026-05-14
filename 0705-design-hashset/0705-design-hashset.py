@@ -1,19 +1,28 @@
 class MyHashSet:
 
     def __init__(self):
-        self.set = [False] * 1000001
-        
+        self.set = [[] for i in range(10001)]
 
     def add(self, key: int) -> None:
-        self.set[key] = True
+        hashed = key % 10**4
+        bucket = self.set[hashed]
+        if key not in bucket:
+            self.set[hashed].append(key)
         
     def remove(self, key: int) -> None:
-        self.set[key] = False
+        hashed = key % 10**4
+        bucket = self.set[hashed]
+        if key in bucket:
+            self.set[hashed].remove(key)
         
     def contains(self, key: int) -> bool:
-        return self.set[key]
+        hashed = key % 10**4
+        bucket = self.set[hashed]
+        if key in bucket:
+            return True
+        else:
+            return False
         
-
 # Your MyHashSet object will be instantiated and called as such:
 # obj = MyHashSet()
 # obj.add(key)
