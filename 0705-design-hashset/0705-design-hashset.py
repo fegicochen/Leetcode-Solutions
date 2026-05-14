@@ -7,13 +7,13 @@ class MyHashSet:
         hashed = key % 10**4
         bucket = self.set[hashed]
         if key not in bucket:
-            self.set[hashed].append(key)
+            bucket.append(key)
         
     def remove(self, key: int) -> None:
         hashed = key % 10**4
         bucket = self.set[hashed]
         if key in bucket:
-            self.set[hashed].remove(key)
+            bucket.remove(key)
         
     def contains(self, key: int) -> bool:
         hashed = key % 10**4
