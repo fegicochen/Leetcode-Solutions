@@ -1,16 +1,12 @@
 class Solution:
     def removeElement(self, nums: List[int], val: int) -> int:
-        n = len(nums)
-        i, j = 0, 0
-        count = 0
-        while j < n:
+        i = 0
+        for j in range(len(nums)):
             if nums[j] != val:
-                count += 1
                 nums[i] = nums[j]
                 i += 1
-            j += 1
         
-        return count
+        return i
         # Time: O(n), Space: O(1)
 
 """
