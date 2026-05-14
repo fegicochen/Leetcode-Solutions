@@ -73,6 +73,7 @@
 | [1470-shuffle-the-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1483-rank-teams-by-votes](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1483-rank-teams-by-votes) |
+| [1929-concatenation-of-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1929-concatenation-of-array) |
 | [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
 | [3028-ant-on-the-boundary](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3028-ant-on-the-boundary) |
 | [3075-maximize-happiness-of-selected-children](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3075-maximize-happiness-of-selected-children) |
@@ -356,6 +357,7 @@
 | ------- |
 | [0067-add-binary](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0067-add-binary) |
 | [0735-asteroid-collision](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0735-asteroid-collision) |
+| [1929-concatenation-of-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1929-concatenation-of-array) |
 | [3028-ant-on-the-boundary](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3028-ant-on-the-boundary) |
 ## Dynamic Programming
 |  |
