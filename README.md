@@ -83,6 +83,7 @@
 | [3075-maximize-happiness-of-selected-children](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3075-maximize-happiness-of-selected-children) |
 | [3202-high-access-employees](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3202-high-access-employees) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3432-count-partitions-with-even-sum-difference) |
+| [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -183,6 +184,7 @@
 | [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
 | [3075-maximize-happiness-of-selected-children](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3075-maximize-happiness-of-selected-children) |
 | [3202-high-access-employees](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3202-high-access-employees) |
+| [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 ## Hash Table
 |  |
 | ------- |
@@ -254,6 +256,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
+| [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 ## String
 |  |
 | ------- |
@@ -335,6 +338,7 @@
 | [0846-hand-of-straights](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0846-hand-of-straights) |
 | [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
 | [3075-maximize-happiness-of-selected-children](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3075-maximize-happiness-of-selected-children) |
+| [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 ## Math
 |  |
 | ------- |
@@ -496,6 +500,7 @@
 | [0907-koko-eating-bananas](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0907-koko-eating-bananas) |
 | [1023-time-based-key-value-store](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1023-time-based-key-value-store) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
+| [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 ## Interactive
 |  |
 | ------- |
