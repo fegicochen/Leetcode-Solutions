@@ -19,3 +19,4 @@ class Solution:
             earliest = min(earliest, max(min_water_end, landStartTime[i]) + landDuration[i])
         
         return earliest
+        # Time: O(m + n), Space: O(1)
