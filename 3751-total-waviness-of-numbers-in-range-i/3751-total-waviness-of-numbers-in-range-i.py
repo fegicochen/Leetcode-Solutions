@@ -19,3 +19,4 @@ class Solution:
             total += findWaviness(i)
         
         return total
+        # Time: O(n*k), Space: O(1)
