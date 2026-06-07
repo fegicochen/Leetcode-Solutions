@@ -7,3 +7,4 @@ class Solution:
                 total_profit += profit
         
         return total_profit
+        # Time: O(n), Space: O(1)
