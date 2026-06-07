@@ -30,3 +30,4 @@ class Solution:
         for node_val in node_map:
             if node_val not in children:
                 return node_map[node_val]
+        # Time: O(n), Space: O(n)
