@@ -7,9 +7,9 @@
 class Solution:
     def createBinaryTree(self, descriptions: List[List[int]]) -> Optional[TreeNode]:
         node_map = {}
-        children = []
+        children = set()
         for p, c, l in descriptions:
-            children.append(c)
+            children.add(c)
             if p in node_map:
                 continue
             node = TreeNode(p)
