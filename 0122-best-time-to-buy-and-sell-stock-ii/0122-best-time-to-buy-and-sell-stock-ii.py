@@ -7,6 +7,3 @@ class Solution:
                 total_profit += profit
         
         return total_profit
-
-
-        
