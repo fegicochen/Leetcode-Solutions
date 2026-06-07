@@ -1,14 +1,12 @@
 class Solution:
     def maxProfit(self, prices: List[int]) -> int:
         max_profit = 0
-        lowest = float('inf')
+        min_price = float('inf')
 
         for p in prices:
-            if p < lowest:
-                lowest = p
-            max_profit = max(max_profit, p - lowest)
+            min_price = min(min_price, p)
+            profit = p - min_price
+            max_profit = max(max_profit, profit)
         
         return max_profit
-        
-        # Time: O(n), Space: O(1)
         
