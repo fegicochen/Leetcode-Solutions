@@ -14,5 +14,6 @@ class Solution:
                 res.append(n)
         
         return res
+        # Time: O(n), Space: O(n)
 
         
