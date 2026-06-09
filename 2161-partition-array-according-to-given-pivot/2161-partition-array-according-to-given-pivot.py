@@ -1,14 +1,19 @@
 class Solution:
     def pivotArray(self, nums: List[int], pivot: int) -> List[int]:
-        less, equal, greater = [], [], []
-        
+        res = []
         for n in nums:
             if n < pivot:
-                less.append(n)
-            elif n == pivot:
-                equal.append(n)
-            else:
-                greater.append(n)
-                
-        return less + equal + greater
+                res.append(n)
+        
+        for n in nums:
+            if n == pivot:
+                res.append(n)
+        
+        for n in nums:
+            if n > pivot:
+                res.append(n)
+        
+        return res
         # Time: O(n), Space: O(n)
+
+        
