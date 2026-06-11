@@ -6,13 +6,13 @@ class Solution:
             adj[v].append(u)
 
         def dfs(node, parent):
-            max_d = -1
+            child_depths = [-1]
 
             for nei in adj[node]:
                 if nei != parent:
-                    max_d = max(max_d, dfs(nei, node))
+                    child_depths.append(dfs(nei, node))
             
-            return max_d + 1
+            return 1 + max(child_depths)
         
         
         return 2**((dfs(1, -1)) - 1) % (10**9 + 7)
