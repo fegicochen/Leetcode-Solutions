@@ -17,5 +17,4 @@ class Solution:
         prev.next = slow.next
 
         return dummy.next
-        
-        
+        # Time: O(n), Space: O(1)
