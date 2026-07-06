@@ -11,9 +11,8 @@ class Solution:
                 continue
             elif l == covered_intervals[-1][0] and r > covered_intervals[-1][1]:
                 covered_intervals.pop()
-                covered_intervals.append([l, r])
-            else:
-                covered_intervals.append([l, r])
+                
+            covered_intervals.append([l, r])
         
         return len(covered_intervals)
             
