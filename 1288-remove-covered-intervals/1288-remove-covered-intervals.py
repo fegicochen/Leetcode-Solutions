@@ -1,19 +1,27 @@
 class Solution:
     def removeCoveredIntervals(self, intervals: List[List[int]]) -> int:
         sorted_intervals = sorted(intervals)
-        n = len(intervals)
-        visited = set()
-        count = n
-        for i in range(n):
-            for j in range(i + 1, n):
-                if i in visited or j in visited:
-                    continue
-                if sorted_intervals[i][0] <= sorted_intervals[j][0] and sorted_intervals[i][1] >= sorted_intervals[j][1]:
-                    count -= 1
-                    visited.add(j)
-                elif sorted_intervals[i][0] >= sorted_intervals[j][0] and sorted_intervals[i][1] <= sorted_intervals[j][1]:
-                    count -= 1
-                    visited.add(i)
+        covered_intervals = []
 
-        return count
-        # Time: O(n^2), Space: O(n)
+        for l, r in sorted_intervals:
+            if not covered_intervals:
+                covered_intervals.append([l, r])
+                continue
+            if l <= covered_intervals[-1][1] and r <= covered_intervals[-1][1]:
+                continue
+            elif l == covered_intervals[-1][0] and r > covered_intervals[-1][1]:
+                covered_intervals.pop()
+                covered_intervals.append([l, r])
+            else:
+                covered_intervals.append([l, r])
+        
+        return len(covered_intervals)
+            
+
+
+
+"""
+intervals =        [[1,4],[3,6],[2,8],[2,9],[3,7]]
+sorted_intervals = [[1,4],[2,8],[2,9],[3,6],[3,7]]
+covered_intervals = [[1,4],  ]
+"""
