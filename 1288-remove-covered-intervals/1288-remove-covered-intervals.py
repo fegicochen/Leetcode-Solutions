@@ -1,7 +1,8 @@
 class Solution:
     def removeCoveredIntervals(self, intervals: List[List[int]]) -> int:
+    # Sort by start ascending (x[0]), then end descending (-x[1])
         intervals.sort(key=lambda x: (x[0], -x[1]))
-
+        
         count = 0
         max_end = -1
         
@@ -11,9 +12,9 @@ class Solution:
             if r > max_end:
                 count += 1
                 max_end = r
-        
+                
         return count
-        # Time: O(n log n), Space: O(n)
+        # Time: O(n log n), Space: O(1)
             
 
 
