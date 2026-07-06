@@ -1,20 +1,18 @@
 class Solution:
     def removeCoveredIntervals(self, intervals: List[List[int]]) -> int:
-        sorted_intervals = sorted(intervals)
-        covered_intervals = []
+        intervals.sort(key=lambda x: (x[0], -x[1]))
 
-        for l, r in sorted_intervals:
-            if not covered_intervals:
-                covered_intervals.append([l, r])
-                continue
-            if l <= covered_intervals[-1][1] and r <= covered_intervals[-1][1]:
-                continue
-            elif l == covered_intervals[-1][0] and r > covered_intervals[-1][1]:
-                covered_intervals.pop()
-                
-            covered_intervals.append([l, r])
+        count = 0
+        max_end = -1
         
-        return len(covered_intervals)
+        for l, r in intervals:
+            # If the current end is greater than the max end we've seen,
+            # it extends further, so it is NOT covered.
+            if r > max_end:
+                count += 1
+                max_end = r
+        
+        return count
         # Time: O(n log n), Space: O(n)
             
 
