@@ -15,6 +15,7 @@ class Solution:
             covered_intervals.append([l, r])
         
         return len(covered_intervals)
+        # Time: O(n log n), Space: O(n)
             
 
 
