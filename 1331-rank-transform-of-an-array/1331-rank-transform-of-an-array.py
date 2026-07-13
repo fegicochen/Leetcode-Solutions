@@ -15,6 +15,7 @@ class Solution:
             res.append(rank_map[n])
         
         return res
+        # Time: O(n log n), Space: O(n)
 
 """
 arr = [40,10,20,30]
