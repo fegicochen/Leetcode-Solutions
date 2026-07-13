@@ -6,9 +6,9 @@ class Solution:
         for n in sorted_arr:
             if n in rank_map:
                 continue
-            else:
-                rank_map[n] = rank
-                rank += 1
+                
+            rank_map[n] = rank
+            rank += 1
         
         res = []
         for n in arr:
