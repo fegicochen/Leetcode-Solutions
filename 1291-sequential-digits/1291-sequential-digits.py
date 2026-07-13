@@ -12,10 +12,9 @@ class Solution:
 
                 if low <= num <= high:
                     res.append(num)
-                    
-        return res
-            
 
+        return res
+        # Time: O(1), Space: O(1)
 
 
 """
