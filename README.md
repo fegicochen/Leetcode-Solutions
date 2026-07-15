@@ -310,6 +310,7 @@
 | [1023-time-based-key-value-store](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1023-time-based-key-value-store) |
 | [1108-defanging-an-ip-address](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1108-defanging-an-ip-address) |
 | [1483-rank-teams-by-votes](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1483-rank-teams-by-votes) |
+| [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1758-minimum-changes-to-make-alternating-binary-string) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2483-minimum-penalty-for-a-shop) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3202-high-access-employees](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3202-high-access-employees) |
