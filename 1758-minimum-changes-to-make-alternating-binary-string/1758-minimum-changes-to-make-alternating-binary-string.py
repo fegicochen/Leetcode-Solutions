@@ -21,6 +21,7 @@ class Solution:
                 zero_one += 1      
         
         return min(one_zero, zero_one)
+        # Time: O(n), Space: O(1)
 
 """
 s = "0100"
