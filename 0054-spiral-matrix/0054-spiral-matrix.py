@@ -29,6 +29,7 @@ class Solution:
                 visited.add((i,j))           
         
         return res
+        # Time: O(m * n), Space: O(m * n)
 
 """
 matrix = 
