@@ -75,6 +75,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1036-rotting-oranges](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1036-rotting-oranges) |
 | [1046-last-stone-weight](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1046-last-stone-weight) |
+| [1260-shift-2d-grid](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1260-shift-2d-grid) |
 | [1288-remove-covered-intervals](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1331-rank-transform-of-an-array) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1394-find-lucky-integer-in-an-array) |
@@ -167,6 +168,7 @@
 | [0695-max-area-of-island](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0733-flood-fill) |
 | [1036-rotting-oranges](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1036-rotting-oranges) |
+| [1260-shift-2d-grid](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1260-shift-2d-grid) |
 ## Sorting
 |  |
 | ------- |
@@ -396,6 +398,7 @@
 | [0054-spiral-matrix](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0067-add-binary) |
 | [0735-asteroid-collision](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0735-asteroid-collision) |
+| [1260-shift-2d-grid](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1260-shift-2d-grid) |
 | [1929-concatenation-of-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1929-concatenation-of-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 | [3028-ant-on-the-boundary](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3028-ant-on-the-boundary) |
