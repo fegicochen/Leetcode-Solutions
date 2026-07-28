@@ -1,33 +1,29 @@
 class Solution:
     def maximumProduct(self, nums: List[int]) -> int:
-        if len(nums) == 3:
-            return nums[0] * nums[1] * nums[2]
-
-        pos = []
-        neg = []
+        max1 = max2 = max3 = float('-inf')
+        min1 = min2 = float('inf')
+        
         for n in nums:
-            if n >= 0:
-                pos.append(n)
-            else:
-                neg.append(n)
-        
-        neg.sort()
-        pos.sort()
-        neg_way = float('-inf')
-        pos_way = float('-inf')
-        all_neg = float('-inf')
-
-        if len(neg) >= 2 and len(pos) >= 1:
-            neg_way = neg[0] * neg[1] * pos[-1]
-
-        if len(pos) >= 3:
-            pos_way = pos[-1] * pos[-2] * pos[-3]
-        
-        if len(neg) >= 3:
-            all_neg = neg[-1] * neg[-2] * neg[-3]
-        
-        return max(neg_way, pos_way, all_neg)
-        # Time: O(n log n), Space: O(n)
+            # Update the 3 largest elements
+            if n > max1:
+                max3 = max2
+                max2 = max1
+                max1 = n
+            elif n > max2:
+                max3 = max2
+                max2 = n
+            elif n > max3:
+                max3 = n
+                
+            # Update the 2 smallest elements
+            if n < min1:
+                min2 = min1
+                min1 = n
+            elif n < min2:
+                min2 = n
+                
+        # The max product is either the top 3 maxes OR the 2 lowest mins * the top max
+        return max(max1 * max2 * max3, min1 * min2 * max1)
 
 """
 [-6,-5,-3,-1,1]
