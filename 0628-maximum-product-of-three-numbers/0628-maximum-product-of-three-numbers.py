@@ -27,6 +27,7 @@ class Solution:
             all_neg = neg[-1] * neg[-2] * neg[-3]
         
         return max(neg_way, pos_way, all_neg)
+        # Time: O(n log n), Space: O(n)
 
 """
 [-6,-5,-3,-1,1]
