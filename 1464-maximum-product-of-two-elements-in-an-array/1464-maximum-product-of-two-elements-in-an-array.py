@@ -1,6 +1,6 @@
 class Solution:
     def maxProduct(self, nums: List[int]) -> int:
-        max1 = max2 = float('-inf')
+        max1 = max2 = 0
         for n in nums:
             if n > max1:
                 max2 = max1
