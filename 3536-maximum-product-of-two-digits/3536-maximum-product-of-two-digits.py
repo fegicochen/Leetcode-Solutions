@@ -7,7 +7,7 @@ class Solution:
         digits.sort()
         max1, max2 = digits[-1], digits[-2]
         return max1 * max2
-        # Time: O(), Space: O()
+        # Time: O(k log k), Space: O(k)
 
 
 """
