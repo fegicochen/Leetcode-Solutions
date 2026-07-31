@@ -23,12 +23,12 @@ class LRUCache:
         if key not in self.cache:
             return -1
         
-        existing_node = self.cache[key]
-        new_node = Node(key, existing_node.val)
-        self.insert_node(new_node)
-        self.remove_node(existing_node)
-        self.cache[key] = new_node
-        return new_node.val
+        node = self.cache[key]
+
+        self.remove_node(node)
+        self.insert_node(node)
+
+        return node.val
         # O(1)
         
 
