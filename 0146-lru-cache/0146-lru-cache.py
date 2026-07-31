@@ -1,4 +1,5 @@
 class Node:
+
     def __init__(self, key=0, val=0):
         self.key = key
         self.val = val
@@ -6,7 +7,6 @@ class Node:
         self.next = None
 
 class LRUCache:
-
 
     def __init__(self, capacity: int):
         self.capacity = capacity
@@ -19,6 +19,7 @@ class LRUCache:
         self.head.next = self.tail
         self.tail.prev = self.head
 
+
     def get(self, key: int) -> int:
         if key not in self.cache:
             return -1
@@ -30,23 +31,22 @@ class LRUCache:
 
         return node.val
         # O(1)
-        
 
     def put(self, key: int, value: int) -> None:
-        # remove node if key exists
         if key in self.cache:
-            found = self.cache[key]
-            self.remove_node(found)
-
-        # insert node to end
+            node = self.cache[key]
+            node.val = value
+            self.remove_node(node)
+            self.insert_node(node)
+            return
+            
         node = Node(key, value)
         self.insert_node(node)
         self.cache[key] = node
         
         if len(self.cache) > self.capacity:
             first = self.head.next
-            first_key = first.key
-            del self.cache[first_key]
+            del self.cache[first.key]
             self.remove_node(first)
         # O(1)
     
