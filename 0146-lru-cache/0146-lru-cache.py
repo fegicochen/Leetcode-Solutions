@@ -39,7 +39,7 @@ class LRUCache:
             self.remove_node(node)
             self.insert_node(node)
             return
-            
+
         node = Node(key, value)
         self.insert_node(node)
         self.cache[key] = node
@@ -60,9 +60,9 @@ class LRUCache:
     
     def remove_node(self, node):
         prev = node.prev
-        next = node.next
-        prev.next = next
-        next.prev = prev
+        nxt = node.next
+        prev.next = nxt
+        nxt.prev = prev
         # O(1)
 
 
