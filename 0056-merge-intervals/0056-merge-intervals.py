@@ -12,8 +12,9 @@ class Solution:
                 res[-1] = [start0, max(end0, end)]
             else:
                 res.append([start,end])
-                
+
         return res
+        # Time: O(n log n), Space: O(n)
 
 """
 intervals = [[1,3],[2,6],[8,10],[15,18]]
