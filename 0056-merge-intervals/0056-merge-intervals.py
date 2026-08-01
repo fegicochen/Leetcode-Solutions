@@ -1,27 +1,28 @@
 class Solution:
     def merge(self, intervals: List[List[int]]) -> List[List[int]]:
-        if not intervals:
-            return []
-
-        sorted_intervals = sorted(intervals, key=lambda x: x[0])
-        n = len(sorted_intervals)
-        merged = [sorted_intervals[0]]
-
-        for i in range(1,n):
-            if sorted_intervals[i][0] <= merged[-1][1]:
-                merged[-1][1] = max(merged[-1][1], sorted_intervals[i][1])
+        intervals.sort()
+        res = []
+        for start, end in intervals:
+            if not res:
+                res.append([start,end])
+                continue
+            
+            start0, end0 = res[-1]
+            if start <= end0:
+                res[-1] = [start0, max(end0, end)]
             else:
-                merged.append(sorted_intervals[i])
+                res.append([start,end])
                 
-        return merged
-
-        # Time: O(n log n), Space: O(n)
+        return res
 
 """
-Input: intervals = [[1,4],[2,3]]
-                            i
-Output: [[1,4]]
+intervals = [[1,3],[2,6],[8,10],[15,18]]
+[1,6]
 
-merged = [[1,4],]
-
+sort
+merge if 2 <= 3
+left = 1
+right = max of 3 and 6
 """
+
+        
