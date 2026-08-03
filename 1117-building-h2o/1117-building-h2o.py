@@ -2,7 +2,7 @@ import threading
 class H2O:
     def __init__(self):
         self.h_sem = threading.Semaphore(2)
-        self.o_sem = threading.Semaphore(1)
+        self.o_sem = threading.Semaphore(0)
         self.h_count = 0
 
 
