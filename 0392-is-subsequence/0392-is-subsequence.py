@@ -9,7 +9,7 @@ class Solution:
                 i += 1
 
         return i == len(s)
-        # Time: O(s + t), Space: O(1)
+        # Time: O(t), Space: O(1)
 
 
 """
