@@ -26,6 +26,7 @@ class Allocator:
                 first_idx = -1
         
         return -1
+        # Time: O(n + s)
         """
         [1,1,3,4,4,4,1,-1,-1,-1]
         first_idx = 7
@@ -43,9 +44,7 @@ class Allocator:
             return count
         
         return 0
-        """
-
-        """
+        # Time: O(k)
 
 # Your Allocator object will be instantiated and called as such:
 # obj = Allocator(n)
