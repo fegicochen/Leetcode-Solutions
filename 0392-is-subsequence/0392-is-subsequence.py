@@ -4,11 +4,12 @@ class Solution:
         for j in range(len(t)):
             if i == len(s):
                 return True
-                
+
             if s[i] == t[j]:
                 i += 1
 
         return i == len(s)
+        # Time: O(s + t), Space: O(1)
 
 
 """
