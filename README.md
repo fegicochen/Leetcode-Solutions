@@ -272,6 +272,7 @@
 | [0202-happy-number](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0283-move-zeroes) |
 | [0295-find-median-from-data-stream](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0295-find-median-from-data-stream) |
+| [0392-is-subsequence](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0647-palindromic-substrings) |
@@ -307,6 +308,7 @@
 | [0242-valid-anagram](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
+| [0392-is-subsequence](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0392-is-subsequence) |
 | [0399-evaluate-division](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0399-evaluate-division) |
 | [0409-longest-palindrome](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0424-longest-repeating-character-replacement) |
@@ -431,6 +433,7 @@
 | [0213-house-robber-ii](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0213-house-robber-ii) |
 | [0322-coin-change](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0322-coin-change) |
 | [0338-counting-bits](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0338-counting-bits) |
+| [0392-is-subsequence](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0392-is-subsequence) |
 | [0435-non-overlapping-intervals](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0435-non-overlapping-intervals) |
 | [0542-01-matrix](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0542-01-matrix) |
 | [0647-palindromic-substrings](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0647-palindromic-substrings) |
