@@ -9,8 +9,6 @@ class Solution:
             word = s[i:i + a_len]
             if word == a:
                 a_indices.append(i)
-        
-        print('a_indices = ', a_indices)
 
         # get b indicies
         b_len = len(b)
@@ -18,23 +16,25 @@ class Solution:
             word = s[i:i + b_len]
             if word == b:
                 b_indices.append(i)
-        
-        print('b_indices = ', b_indices)
 
         # find if a's are beautiful
-        for i in a_indices:
-            for j in b_indices:
-                if abs(j-i) <= k:
-                    beautiful.append(i)
-                    break
-        
-        return beautiful
+        a_p = 0
+        b_p = 0
+        while a_p < len(a_indices) and b_p < len(b_indices):
+            if b_indices[b_p] < (a_indices[a_p] - k):
+                b_p += 1
+            elif b_indices[b_p] > (a_indices[a_p] + k):
+                a_p += 1
+            else:
+                beautiful.append(a_indices[a_p])
+                a_p += 1
 
+        return beautiful
+        # Time: O(n * m), Space: O(n)
 
 """
 a_indices = [16, 33]
 b_indices = [4, 18]
 beautiful = []
 """
-        
         
