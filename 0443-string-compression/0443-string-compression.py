@@ -1,27 +1,28 @@
 class Solution:
     def compress(self, chars: List[str]) -> int:
         write, read = 0, 0
-        count = 1
-        amt = ''
-        while True:
+
+        while read < len(chars):
             char = chars[read]
-            read += 1
+            count = 0
+
+            # count consec identical chars
             while read < len(chars) and chars[read] == char:
                 read += 1
                 count += 1
 
-            
+            # write the char to write pointer
             chars[write] = char
-            if count > 1:
-                amt = str(count)
-                chars[write + 1 : write + 1 + len(amt)] = amt
-            
-            if read >= len(chars):
-                return write + 1 + len(amt)
+            write += 1
 
-            write = write + 1 + len(amt)
-            count = 1
-            amt = ''
+            # if count > 1, write each digit of count
+            if count > 1:
+                for d in str(count):
+                    chars[write] = d
+                    write += 1
+            
+        return write
+        # Time: O(n), Space: O(1)
 
 
 
