@@ -23,17 +23,3 @@ class Solution:
             
         return write
         # Time: O(n), Space: O(1)
-
-
-
-"""
-["a","3","b","2","b","a","a"]
-                  w
-                      r
-
-char = 'b'
-count = 2
-amt = '2'
-chars[1:2]
-"""
-        
