@@ -1,7 +1,7 @@
 from collections import defaultdict
 class Solution:
     def containsNearbyDuplicate(self, nums: List[int], k: int) -> bool:
-        seen = dict()
+        seen = {}
         for i, v in enumerate(nums):
             if v in seen:
                 j = seen[v]
