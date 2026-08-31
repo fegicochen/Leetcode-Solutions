@@ -11,4 +11,4 @@ class Solution:
                 window.remove(nums[i-k])
             
         return False
-        # Time: O(n), Space: O(n)
+        # Time: O(n), Space: O(k)
