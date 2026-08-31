@@ -19,8 +19,6 @@ class Solution:
                 curr_slope = 'inf'
             if curr_slope != slope:
                 return False
-        
-        return True
-        
 
-        
+        return True
+        # Time: O(n), Space: O(1)
