@@ -8,4 +8,5 @@ class Solution:
             res ^= n
         
         return res
+        # Time: O(n), Space: O(1)
         
