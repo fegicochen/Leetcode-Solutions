@@ -1,13 +1,14 @@
 class Solution:
     def containsNearbyDuplicate(self, nums: List[int], k: int) -> bool:
-        seen = {}
+        window = set()
         for i, v in enumerate(nums):
-            if v in seen:
-                j = seen[v]
-                if i - j <= k:
-                    return True
+            if v in window:
+                return True
             
-            seen[v] = i
+            window.add(v)
+
+            if len(window) > k:
+                window.remove(nums[i-k])
             
         return False
         # Time: O(n), Space: O(n)
