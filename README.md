@@ -77,6 +77,7 @@
 | [1036-rotting-oranges](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1036-rotting-oranges) |
 | [1046-last-stone-weight](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1046-last-stone-weight) |
 | [1202-smallest-string-with-swaps](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1232-check-if-it-is-a-straight-line](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1260-shift-2d-grid](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1260-shift-2d-grid) |
 | [1288-remove-covered-intervals](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1331-rank-transform-of-an-array) |
@@ -394,6 +395,7 @@
 | [0268-missing-number](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0973-k-closest-points-to-origin](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0973-k-closest-points-to-origin) |
+| [1232-check-if-it-is-a-straight-line](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1232-check-if-it-is-a-straight-line) |
 | [3099-harshad-number](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3099-harshad-number) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3536-maximum-product-of-two-digits](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3536-maximum-product-of-two-digits) |
@@ -673,6 +675,7 @@
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0973-k-closest-points-to-origin) |
+| [1232-check-if-it-is-a-straight-line](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1232-check-if-it-is-a-straight-line) |
 ## Rolling Hash
 |  |
 | ------- |
