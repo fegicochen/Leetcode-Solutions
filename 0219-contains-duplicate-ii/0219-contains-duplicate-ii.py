@@ -1,13 +1,14 @@
+from collections import defaultdict
 class Solution:
     def containsNearbyDuplicate(self, nums: List[int], k: int) -> bool:
-        seen = {}
+        seen = defaultdict(list)
         for i, v in enumerate(nums):
             if v in seen:
-                j = seen[v]
-                if (i-j) <= k:
+                j = seen[v][-1]
+                if abs(i - j) <= k:
                     return True
-
-            seen[v] = i
+            
+            seen[v].append(i)
             
         return False
         
