@@ -4,11 +4,10 @@ class Solution:
         for i, v in enumerate(nums):
             if v in seen:
                 j = seen[v]
-                if abs(i - j) <= k:
+                if i - j <= k:
                     return True
             
             seen[v] = i
             
         return False
         # Time: O(n), Space: O(n)
-        
