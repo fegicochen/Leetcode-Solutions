@@ -1,9 +1,11 @@
 class Solution:
     def singleNumber(self, nums: List[int]) -> int:
-        res = 0
-        for n in nums:
-            res = n ^ res
-        return res
+        if len(nums) == 1:
+            return nums[0]
+
+        res = nums[0]
+        for n in nums[1:]:
+            res ^= n
         
-    # Time: O(n), Space: O(1)
+        return res
         
