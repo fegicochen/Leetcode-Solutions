@@ -22,7 +22,7 @@ class Solution:
                 dfs(nei, connected_components)
 
             
-        # iterate through each index and find connected components
+        # iterate through each idx and find connected components then sort and put into res
 
         for i in range(len(s)):
             if i in visited:
@@ -43,5 +43,4 @@ class Solution:
                 res[idx] = char
         
         return ''.join(res)
-
-
+        # Time: O(n + m), Space: O(n + m)
