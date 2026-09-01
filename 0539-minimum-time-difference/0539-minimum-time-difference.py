@@ -49,8 +49,9 @@ class Solution:
         
         wrap = (first_true + 1440) - prev_true
         best = min(wrap, best)
-        
+
         return best
+        # Time: O(n), Space: O(1)
 """
 True False True False False
 0    1      2
