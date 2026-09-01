@@ -17,14 +17,11 @@ from collections import defaultdict
 class Solution:
     def findWinners(self, matches: List[List[int]]) -> List[List[int]]:
         players = set()
-        for w, l in matches:
-            if w not in players:
-                players.add(w)
-            if l not in players:
-                players.add(l)
-        
         losses = defaultdict(int)
+        
         for w, l in matches:
+            players.add(w)
+            players.add(l)
             losses[l] += 1
         
         zero_losses = []
