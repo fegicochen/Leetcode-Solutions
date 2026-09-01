@@ -16,25 +16,24 @@ make array of 10^5 + 1 indices. count losses and go over array and add to zero a
 from collections import defaultdict
 class Solution:
     def findWinners(self, matches: List[List[int]]) -> List[List[int]]:
-        players = set()
-        losses = defaultdict(int)
+        losses = [-1] * 100001
         
         for w, l in matches:
-            players.add(w)
-            players.add(l)
-            losses[l] += 1
+            if losses[w] == -1:
+                losses[w] = 0
+
+            losses[l] = max(losses[l] + 1, 1)
         
         zero_losses = []
         one_loss = []
 
-        for p in players:
-            if p in losses:
-                if losses[p] == 1:
-                    one_loss.append(p)
-            else:
-                zero_losses.append(p)
-
-        zero_losses.sort()
-        one_loss.sort()
+        for i, l in enumerate(losses):
+            if l == 0:
+                zero_losses.append(i)
+            elif l == 1:
+                one_loss.append(i)
+                
         return [zero_losses, one_loss]
         # Time: O(n log n), Space: O(n)
+
+        
