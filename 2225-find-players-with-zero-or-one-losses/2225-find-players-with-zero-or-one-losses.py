@@ -32,8 +32,8 @@ class Solution:
                 zero_losses.append(i)
             elif l == 1:
                 one_loss.append(i)
-                
+
         return [zero_losses, one_loss]
-        # Time: O(n log n), Space: O(n)
+        # Time: O(n), Space: O(1)
 
         
