@@ -17,12 +17,14 @@ from collections import defaultdict
 class Solution:
     def findWinners(self, matches: List[List[int]]) -> List[List[int]]:
         losses = [-1] * 100001
+        # O(1) space
         
         for w, l in matches:
             if losses[w] == -1:
                 losses[w] = 0
 
             losses[l] = max(losses[l] + 1, 1)
+        # O(n) time
         
         zero_losses = []
         one_loss = []
@@ -32,8 +34,7 @@ class Solution:
                 zero_losses.append(i)
             elif l == 1:
                 one_loss.append(i)
+        # O(1) time
 
         return [zero_losses, one_loss]
         # Time: O(n), Space: O(1)
-
-        
