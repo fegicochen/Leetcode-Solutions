@@ -40,5 +40,4 @@ class Solution:
         zero_losses.sort()
         one_loss.sort()
         return [zero_losses, one_loss]
-
-        
+        # Time: O(n log n), Space: O(n)
