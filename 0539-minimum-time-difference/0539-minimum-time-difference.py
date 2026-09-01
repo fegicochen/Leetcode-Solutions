@@ -23,20 +23,36 @@ class Solution:
 
             return hours * 60 + minutes
 
-        minutes = []
+        if len(timePoints) > 1440:
+            return 0
+        
+        minutes = [False] * 1440 # indices 0 to 1439
         for t in timePoints:
             minute = stringToMinutes(t)
-            minutes.append(minute)
+            if minutes[minute] == True:
+                return 0
+            minutes[minute] = True
         
-        minutes.sort()
-
         best = float('inf')
-        for i in range(1, len(timePoints)):
-            diff = minutes[i] - minutes[i-1]
-            best = min(best, diff)
+        prev_true = None
+        first_true = None
+        for i, v in enumerate(minutes):
+            if v == True:
+                if prev_true == None:
+                    prev_true = i
+                    first_true = i
+                    continue
+
+                diff = i - prev_true
+                best = min(best, diff)
+                prev_true = i
         
-        wrap_diff = (minutes[0] + 1440) - minutes[-1]
-        best = min(best, wrap_diff)
+        wrap = (first_true + 1440) - prev_true
+        best = min(wrap, best)
         
         return best
-        # Time: O(n log n), Space: O(n)
+"""
+True False True False False
+0    1      2
+
+"""
