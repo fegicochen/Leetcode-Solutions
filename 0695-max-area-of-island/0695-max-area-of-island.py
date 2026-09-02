@@ -2,31 +2,24 @@ class Solution:
     def maxAreaOfIsland(self, grid: List[List[int]]) -> int:
         n, m = len(grid), len(grid[0])
 
-        cur = [0]
-        best = [0]
+        best = 0
+        visited = set()
+        def dfs(row, col):
+            if row < 0 or row >= n or col < 0 or col >= m or (row, col) in visited or grid[row][col] == 0:
+                return 0
 
-        def dfs(i, j):
-            if i < 0 or i >= n or j < 0 or j >=m or grid[i][j] == 0:
-                return
+            visited.add((row,col))
 
-            grid[i][j] = 0
-            cur[0] += 1
-            best[0] = max(best[0], cur[0])
-
-            dfs(i+1, j)
-            dfs(i-1, j)
-            dfs(i, j+1)
-            dfs(i, j-1)
-
-        for row in range(n):
-            for col in range(m):
-                if grid[row][col] == 1:
-                    dfs(row, col)
-                    cur[0] = 0
-
-        return best[0]
-        # Time: O(n*m), Space:O(n*m)
-                
-                    
+            return (1 + 
+            dfs(row + 1, col) +
+            dfs(row - 1, col) +
+            dfs(row, col + 1) +
+            dfs(row , col - 1))
         
+        for i in range(n):
+            for j in range(m):
+                if grid[i][j] == 1 and (i, j) not in visited:
+                    area = dfs(i, j)
+                    best = max(best, area)
         
+        return best   
