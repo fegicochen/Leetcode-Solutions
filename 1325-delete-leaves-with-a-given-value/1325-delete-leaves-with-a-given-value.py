@@ -16,5 +16,5 @@ class Solution:
             return None
         
         return root
-        # Time: O(n), Space: O(log n)
+        # Time: O(n), Space: O(n)
         
