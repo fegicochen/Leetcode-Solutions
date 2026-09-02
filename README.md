@@ -129,6 +129,7 @@
 | [0743-network-delay-time](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0743-network-delay-time) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1325-delete-leaves-with-a-given-value](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1325-delete-leaves-with-a-given-value) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [3558-number-of-ways-to-assign-edge-weights-i](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3558-number-of-ways-to-assign-edge-weights-i) |
 ## Breadth-First Search
@@ -537,6 +538,7 @@
 | [0572-subtree-of-another-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0572-subtree-of-another-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
+| [1325-delete-leaves-with-a-given-value](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1325-delete-leaves-with-a-given-value) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2196-create-binary-tree-from-descriptions) |
 | [3558-number-of-ways-to-assign-edge-weights-i](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3558-number-of-ways-to-assign-edge-weights-i) |
@@ -556,6 +558,7 @@
 | [0572-subtree-of-another-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0572-subtree-of-another-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
+| [1325-delete-leaves-with-a-given-value](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1325-delete-leaves-with-a-given-value) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2196-create-binary-tree-from-descriptions) |
 ## Binary Search
