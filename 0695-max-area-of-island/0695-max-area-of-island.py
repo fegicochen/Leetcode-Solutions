@@ -21,4 +21,5 @@ class Solution:
                     area = dfs(i, j)
                     best = max(best, area)
         
-        return best   
+        return best
+        # Time: O(m * n), Space: O(1)
