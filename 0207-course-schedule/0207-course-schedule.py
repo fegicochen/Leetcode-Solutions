@@ -1,37 +1,33 @@
+from collections import defaultdict, deque
 class Solution:
-    def canFinish(self, numCourses: int, prerequisites: List[List[int]]) -> bool:
-        g = defaultdict(list)
-        courses = prerequisites
-        for a, b in courses:
-            g[a].append(b)
-        
-        UNVISITED = 0
-        VISITING = 1
-        VISITED = 2
-        states = [UNVISITED] * numCourses
+    def canFinish(self, numCourses: int, prerequisites: list[list[int]]) -> bool:
+        indegree = [0] * numCourses
+        adj = defaultdict(list)
 
-        def dfs(node):
-            state = states[node]
-            if state == VISITED:
-                return True
-            elif state == VISITING:
-                return False
-            else:
-                states[node] = VISITING
-                for nei in g[node]:
-                    if not dfs(nei):
-                        return False
-                states[node] = VISITED
-                return True
+        for course, prereq in prerequisites:
+            adj[prereq].append(course)
+            indegree[course] += 1
         
+        queue = deque()
+
         for i in range(numCourses):
-            if not dfs(i):
-                return False
-            
-        return True
-
-        # Time: O(N + E), Space: O(N + E)
-
-
+            if indegree[i] == 0:
+                queue.append(i)
         
+        courses_taken = 0
+
+        while queue:
+            curr = queue.popleft()
+            courses_taken += 1
+
+            for course in adj[curr]:
+                indegree[course] -= 1
+
+                if indegree[course] == 0:
+                    queue.append(course)
+
+        return courses_taken == numCourses
+
+
+
         
