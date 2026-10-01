@@ -27,6 +27,7 @@ class Solution:
                     queue.append(course)
 
         return courses_taken == numCourses
+        # Time: O(v + e), Space: O(v + e)
 
 
 
