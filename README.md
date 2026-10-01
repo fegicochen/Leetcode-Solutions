@@ -17,6 +17,7 @@
 | [0042-trapping-rain-water](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0046-permutations) |
+| [0048-rotate-image](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0054-spiral-matrix) |
@@ -169,6 +170,7 @@
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0036-valid-sudoku) |
+| [0048-rotate-image](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0079-word-search) |
@@ -396,6 +398,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0002-add-two-numbers) |
 | [0012-integer-to-roman](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0012-integer-to-roman) |
+| [0048-rotate-image](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0069-sqrtx) |
