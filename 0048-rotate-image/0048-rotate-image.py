@@ -12,13 +12,3 @@ class Solution:
             matrix[i].reverse()
         
         # Time: O(n^2), Space: O(1)
-                
-
-
-
-"""
-0,0 -> 0,1
-0,1 -> 1,1
-1,0 -> 0,0
-1,1 -> 1,0
-"""
