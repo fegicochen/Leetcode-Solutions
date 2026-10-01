@@ -3,19 +3,15 @@ class Solution:
         """
         Do not return anything, modify matrix in-place instead.
         """
-        inputs = []
         n = len(matrix)
         for i in range(n):
-            for j in range(n):
-                inputs.append(matrix[i][j])
+            for j in range(i + 1, n):
+                matrix[i][j], matrix[j][i] = matrix[j][i], matrix[i][j]
         
-        count = 0
-        for c in range(n-1, -1, -1):
-            for r in range(n):
-                matrix[r][c] = inputs[count]
-                count += 1
+        for i in range(n):
+            matrix[i].reverse()
         
-        # Time: O(n^2), Space: O(n^2)
+        # Time: O(n^2), Space: O(1)
                 
 
 
