@@ -14,6 +14,8 @@ class Solution:
             for r in range(n):
                 matrix[r][c] = inputs[count]
                 count += 1
+        
+        # Time: O(n^2), Space: O(n^2)
                 
 
 
