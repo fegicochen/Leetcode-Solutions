@@ -22,5 +22,7 @@ class Solution:
                 if i in zero_rows or j in zero_cols:
                     matrix[i][j] = 0
         
+        # Time: O(m * n), Space: O(m + n)
+        
         
         
