@@ -3,47 +3,23 @@ class Solution:
         p1 = len(num1) - 1
         p2 = len(num2) - 1
         res = []
-        sum = 0
-        carry = False
+        carry = 0
 
-        while p1 >= 0 and p2 >= 0:
-            d1 = int(num1[p1])
-            d2 = int(num2[p2])
+        while p1 >= 0 or p2 >= 0 or carry:
+            d1 = int(num1[p1]) if p1 >= 0 else 0
+            d2 = int(num2[p2]) if p2 >= 0 else 0
 
-            sum = d1 + d2 + 1 if carry else d1 + d2
+            current_sum = d1 + d2 + carry
 
-            res.append(str(sum % 10))
+            res.append(str(current_sum % 10))
 
-            if sum > 9:
-                carry = True
+            if current_sum > 9:
+                carry = 1
             else:
-                carry = False
+                carry = 0
             
             p1 -= 1
             p2 -= 1
-        
-        while p1 >= 0:
-            sum = int(num1[p1]) + 1 if carry else int(num1[p1])
-            res.append(str(sum % 10))
-            if sum > 9:
-                carry = True
-            else:
-                carry = False
-            
-            p1 -= 1
-
-        while p2 >= 0:
-            sum = int(num2[p2]) + 1 if carry else int(num2[p2])
-            res.append(str(sum % 10))
-            if sum > 9:
-                carry = True
-            else:
-                carry = False
-            
-            p2 -= 1
-        
-        if carry:
-            res.append('1')
         
         res.reverse()
 
