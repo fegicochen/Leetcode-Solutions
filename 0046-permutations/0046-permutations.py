@@ -7,7 +7,7 @@ class Solution:
 
         def backtrack():
             if len(sol) == len(nums):
-                res.append(sol.copy())
+                res.append(sol[:])
                 return
 
             for n in nums:
