@@ -1,23 +1,21 @@
 class Solution:
-    def permute(self, nums: List[int]) -> List[List[int]]:
-        n = len(nums)
-        ans, sol = [], []
+    def permute(self, nums: list[int]) -> list[list[int]]:
+        if not nums:
+            return []
+        
+        res, sol = [], []
 
         def backtrack():
-            if len(sol) == n:
-                ans.append(sol[:])
+            if len(sol) == len(nums):
+                res.append(sol.copy())
                 return
 
-            # iterate over indices
-            for x in nums:
-                if x not in sol:
-                    sol.append(x)
+            for n in nums:
+                if n not in sol:
+                    sol.append(n)
                     backtrack()
                     sol.pop()
-
-        backtrack()
         
-        return ans
-        # Time: O(n!), Space: O(n)
-
+        backtrack()
+        return res
         
