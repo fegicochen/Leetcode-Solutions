@@ -26,6 +26,7 @@ class Solution:
             return ''
 
         return ''.join(res)
+    # Time: O(n), Space: O(n)
     
 """
 heap = [  ]
