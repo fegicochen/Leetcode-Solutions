@@ -15,7 +15,7 @@ class Solution:
                 if rooms[r][c] == 0:
                     q.append((r,c))
         
-        level = 0
+        level = 1
         moves = [(-1, 0), (1, 0), (0, -1), (0, 1)]
         while q:
             n = len(q)
@@ -26,7 +26,7 @@ class Solution:
                     nr = r + dr
                     nc = c + dc
                     if 0 <= nr < ROWS and 0 <= nc < COLS and rooms[nr][nc] == INF:
-                        rooms[nr][nc] = level + 1
+                        rooms[nr][nc] = level
                         q.append((nr, nc))
 
             level += 1
