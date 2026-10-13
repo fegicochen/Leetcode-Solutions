@@ -414,6 +414,7 @@
 | [0070-climbing-stairs](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0202-happy-number) |
+| [0223-rectangle-area](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0223-rectangle-area) |
 | [0227-basic-calculator-ii](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0227-basic-calculator-ii) |
 | [0268-missing-number](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0268-missing-number) |
 | [0415-add-strings](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0415-add-strings) |
@@ -706,6 +707,7 @@
 ## Geometry
 |  |
 | ------- |
+| [0223-rectangle-area](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0223-rectangle-area) |
 | [0836-rectangle-overlap](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0836-rectangle-overlap) |
 | [0973-k-closest-points-to-origin](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1232-check-if-it-is-a-straight-line) |
