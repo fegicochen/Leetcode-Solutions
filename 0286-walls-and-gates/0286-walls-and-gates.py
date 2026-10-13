@@ -5,33 +5,32 @@ class Solution:
         Do not return anything, modify rooms in-place instead.
         """
         q = deque()
-        visited = set()
 
         ROWS = len(rooms)
         COLS = len(rooms[0])
+        INF = 2147483647
 
         for r in range(ROWS):
             for c in range(COLS):
                 if rooms[r][c] == 0:
                     q.append((r,c))
-                    visited.add((r,c))
         
         level = 0
         moves = [(-1, 0), (1, 0), (0, -1), (0, 1)]
         while q:
             n = len(q)
-            for i in range(n):
-                row, col = q.popleft()
-                rooms[row][col] = level
+            for _ in range(n):
+                r, c = q.popleft()
+                rooms[r][c] = level
                 for dr, dc in moves:
-                    new_row = row + dr
-                    new_col = col + dc
-                    if 0 <= new_row < ROWS and 0 <= new_col < COLS and (new_row, new_col) not in visited and rooms[new_row][new_col] != -1:
-                        q.append((new_row, new_col))
-                        visited.add((new_row, new_col))
-            level += 1
-        
+                    nr = r + dr
+                    nc = c + dc
+                    if 0 <= nr < ROWS and 0 <= nc < COLS and rooms[nr][nc] == INF:
+                        rooms[nr][nc] = level + 1
+                        q.append((nr, nc))
 
+            level += 1
+            
 """
 Input: rooms = 
 [[I,-1,0,I],
