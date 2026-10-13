@@ -1,48 +1,42 @@
 class Solution:
     def validateBinaryTreeNodes(self, n: int, leftChild: list[int], rightChild: list[int]) -> bool:
-        in_degree = [0] * n
-        for i in range(n):
-            left = leftChild[i]
-            right = rightChild[i]
+        left_set = set(leftChild)
+        right_set = set(rightChild)
 
-            if left >= 0:
-                in_degree[left] += 1
-                if in_degree[left] > 1: return False
-
-            if right >= 0:
-                in_degree[right] += 1
-                if in_degree[right] > 1: return False
-        
         root = -1
-        for idx, deg in enumerate(in_degree):
-            if deg == 0:
-                if root != -1:
-                    return False
-                root = idx
-                
-        
+
+        for val in range(n):
+            if val not in left_set and val not in right_set:
+                root = val
+                break
+
         if root == -1:
             return False
-        
+
         visited = set()
+
         def dfs(node):
-            if node == -1:
-                return
-            
+            if node in visited:
+                return False
+
             visited.add(node)
 
-            left = leftChild[node]
-            right = rightChild[node]
-
-            if left not in visited:
-                dfs(left)
+            if leftChild[node] >= 0:
+                if not dfs(leftChild[node]):
+                    return False
             
-            if right not in visited:
-                dfs(right)
+            if rightChild[node] >= 0:
+                if not dfs(rightChild[node]):
+                    return False
+            
+            return True
         
-        dfs(root)
+        ans = dfs(root)
 
-        return len(visited) == n
+        if len(visited) != n:
+            return False
+            
+        return ans
 
 
         
