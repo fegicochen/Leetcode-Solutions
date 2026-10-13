@@ -5,7 +5,6 @@
 #         self.next = next
 class Solution:
     def mergeTwoLists(self, list1: ListNode | None, list2: ListNode | None) -> ListNode | None:
-        # Time: O(n + m), Space: O(1)
         dummy = ListNode(-1)
         curr = dummy
         while list1 and list2:
@@ -25,6 +24,7 @@ class Solution:
         
         return dummy.next
 
+        # Time: O(n + m), Space: O(1)
 
 
 """
