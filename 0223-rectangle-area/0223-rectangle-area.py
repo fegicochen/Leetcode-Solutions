@@ -16,21 +16,4 @@ class Solution:
             overlap = x_overlap * y_overlap
 
         return area_a + area_b - overlap
-                
-
-
-
-"""
-area_a = (ax2 - ax1) * (ay2 - ay1) = (3+3) * (4) = 24
-area_b = (bx2 - bx1) * (by2 - bx1) = 
-
-overlap = 0
-if (ax1 < bx1 < ax2) and (ay1 < by2 < ay2):
-    x = ax2 - bx1 = 3
-    y = by2 - ay1 = 2
-    overlap = x * y
-
-return area_a + area_b - overlap
-
-"""
         
