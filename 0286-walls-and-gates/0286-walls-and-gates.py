@@ -21,7 +21,7 @@ class Solution:
             n = len(q)
             for _ in range(n):
                 r, c = q.popleft()
-                rooms[r][c] = level
+
                 for dr, dc in moves:
                     nr = r + dr
                     nc = c + dc
@@ -30,6 +30,8 @@ class Solution:
                         q.append((nr, nc))
 
             level += 1
+        
+        # Time: O(m * n), Space: O(m * n)
             
 """
 Input: rooms = 
