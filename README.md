@@ -136,6 +136,7 @@
 | [1325-delete-leaves-with-a-given-value](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1325-delete-leaves-with-a-given-value) |
 | [1361-validate-binary-tree-nodes](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1361-validate-binary-tree-nodes) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [3558-number-of-ways-to-assign-edge-weights-i](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3558-number-of-ways-to-assign-edge-weights-i) |
 ## Breadth-First Search
 |  |
@@ -166,6 +167,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1361-validate-binary-tree-nodes](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1361-validate-binary-tree-nodes) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Union Find
 |  |
 | ------- |
@@ -277,6 +279,7 @@
 | [1483-rank-teams-by-votes](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1483-rank-teams-by-votes) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2225-find-players-with-zero-or-one-losses) |
+| [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2502-design-memory-allocator](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2502-design-memory-allocator) |
 | [3202-high-access-employees](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3202-high-access-employees) |
 ## Two Pointers
@@ -567,6 +570,7 @@
 | [1361-validate-binary-tree-nodes](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1361-validate-binary-tree-nodes) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2196-create-binary-tree-from-descriptions) |
+| [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [3558-number-of-ways-to-assign-edge-weights-i](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3558-number-of-ways-to-assign-edge-weights-i) |
 ## Binary Tree
 |  |
@@ -588,6 +592,7 @@
 | [1361-validate-binary-tree-nodes](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1361-validate-binary-tree-nodes) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2196-create-binary-tree-from-descriptions) |
+| [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Binary Search
 |  |
 | ------- |
