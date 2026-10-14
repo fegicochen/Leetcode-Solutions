@@ -7,6 +7,7 @@
 class Solution:
     def diameterOfBinaryTree(self, root: Optional[TreeNode]) -> int:
         max_d = 0
+        
         def dfs(node):
             nonlocal max_d
             if not node:
