@@ -3,11 +3,20 @@ class Solution:
         n = len(nums)
         total = 0
         for i in range(n):
-            for j in range(i + 1, n + 1):
-                sub = nums[i:j]
-                distinct = set(sub)
-                total += len(distinct)**2
+            seen = set()
+            for j in range(i, n):
+                seen.add(nums[j])
+                total += len(seen)**2
         
         return total
-        # Time: O(n^3), Space: O(n)
+        # Time: O(n^2), Space: O(n)
+""" 
+total = 0
+seen = {1}
+[1,2,1]
+ i
+ j
+
+ 1 , 12, 121, 2, 21, 1
+"""
                 
