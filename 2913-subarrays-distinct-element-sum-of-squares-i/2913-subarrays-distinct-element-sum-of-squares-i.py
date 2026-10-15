@@ -9,4 +9,5 @@ class Solution:
                 total += len(distinct)**2
         
         return total
+        # Time: O(n^3), Space: O(n)
                 
