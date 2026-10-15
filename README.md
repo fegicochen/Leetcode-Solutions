@@ -97,6 +97,7 @@
 | [2225-find-players-with-zero-or-one-losses](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
 | [2502-design-memory-allocator](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2502-design-memory-allocator) |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3028-ant-on-the-boundary](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3028-ant-on-the-boundary) |
 | [3075-maximize-happiness-of-selected-children](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3075-maximize-happiness-of-selected-children) |
 | [3202-high-access-employees](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3202-high-access-employees) |
@@ -282,6 +283,7 @@
 | [2225-find-players-with-zero-or-one-losses](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2502-design-memory-allocator](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2502-design-memory-allocator) |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3202-high-access-employees](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3202-high-access-employees) |
 ## Two Pointers
 |  |
@@ -813,4 +815,12 @@
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0543-diameter-of-binary-tree) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Segment Tree
+|  |
+| ------- |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 <!---LeetCode Topics End-->
