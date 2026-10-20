@@ -1,13 +1,12 @@
 from collections import defaultdict
 class Solution:
     def characterReplacement(self, s: str, k: int) -> int:
-        n = len(s)
         count = defaultdict(int)
         max_freq = 0
         i, j = 0, 0
         longest = 0
 
-        while j < n:
+        while j < len(s):
             count[s[j]] += 1
             max_freq = max(max_freq, count[s[j]])
 
@@ -21,15 +20,14 @@ class Solution:
         return longest
 """
 AABABBA
-i
- j
+ i
+    j
 
 k = 1
 
-count = {A: 1}
-max_f = 1
-window = 1
-longest = 0
+count = {A: 2, B:2}
+max_f = 3
+longest = 4
 
 
 
