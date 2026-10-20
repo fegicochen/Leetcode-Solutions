@@ -1,4 +1,3 @@
-from collections import defaultdict
 class Solution:
     def characterReplacement(self, s: str, k: int) -> int:
         counts = [0] * 26
