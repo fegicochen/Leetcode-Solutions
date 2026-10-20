@@ -1,15 +1,19 @@
 class Solution:
     def isPalindrome(self, x: int) -> bool:
-        return str(x) == str(x)[::-1]
-        # Time: O(n), Space: O(n)
+        if x < 0 or ((x % 10) == 0 and x != 0):
+            return False
+        
+        reversed_half = 0
+        while x > reversed_half:
+            reversed_half = (reversed_half * 10) + (x % 10)
+            x //= 10
+        
+        return x == reversed_half or x == (reversed_half // 10)
+        # Time: O(logn), Space: O(1)
 
 
 
 """
-less than 0 is false
-
-while l < r:
-121
- l
- r
+reversed_half = 0
+x = 0
 """
