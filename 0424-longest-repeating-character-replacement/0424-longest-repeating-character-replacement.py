@@ -3,26 +3,26 @@ class Solution:
     def characterReplacement(self, s: str, k: int) -> int:
         count = defaultdict(int)
         max_freq = 0
-        i, j = 0, 0
+        l, r = 0, 0
         longest = 0
 
-        while j < len(s):
-            count[s[j]] += 1
-            max_freq = max(max_freq, count[s[j]])
+        while r < len(s):
+            count[s[r]] += 1
+            max_freq = max(max_freq, count[s[r]])
 
-            while (j - i + 1) - max_freq > k:
-                count[s[i]] -= 1
-                i += 1
-        
-            longest = max(longest, (j - i + 1))
-
-            j += 1
+            if k >= (r - l + 1) - max_freq:
+                longest = max(longest, (r - l + 1))
+            else:
+                count[s[l]] -= 1
+                l += 1
+                
+            r += 1
         return longest
         # Time: O(n), Space: O(n)
 """
 AABABBA
- i
-    j
+l
+r
 
 k = 1
 
@@ -37,7 +37,7 @@ longest = 4
 if <= k good
 
 while len window - maxfreq > k
-i += 1
+l += 1
 decrement freq
 
 max ever is len of str
