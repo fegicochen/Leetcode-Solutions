@@ -1,21 +1,6 @@
 class Solution:
     def isPalindrome(self, x: int) -> bool:
-        if x < 0:
-            return False
-        
-        string_x = str(x)
-        n = len(string_x)
-
-        l, r = 0, n - 1
-
-        while l < r:
-            if string_x[l] != string_x[r]:
-                return False
-
-            l += 1
-            r -= 1
-        
-        return True
+        return str(x) == str(x)[::-1]
         # Time: O(n), Space: O(n)
 
 
