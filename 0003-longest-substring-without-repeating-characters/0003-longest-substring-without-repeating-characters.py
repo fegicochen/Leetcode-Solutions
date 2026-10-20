@@ -1,16 +1,23 @@
 class Solution:
     def lengthOfLongestSubstring(self, s: str) -> int:
-        seen = set()
-        l = 0
-        best = 0
+        n = len(s)
+        max_len = 0
+        for i in range(n):
+            seen = set()
+            for j in range(i, n):
+                if s[j] in seen:
+                    break
+                seen.add(s[j])
+                max_len = max(max_len, len(seen))
+        
+        return max_len
+        # Time: O(n^2), Space: O(n)
 
-        for r in range(len(s)):
-            while s[r] in seen:
-                seen.remove(s[l])
-                l += 1
-            best = max(best, r - l + 1)
-            seen.add(s[r])
+"""
+pwwkew
+i
+j
+{}
 
-        return best
-
-        # Time: O(n), Space: O(n)
+Time: O(n^2), Space: O(n)
+"""
