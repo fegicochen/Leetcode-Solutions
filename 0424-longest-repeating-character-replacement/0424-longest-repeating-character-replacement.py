@@ -18,6 +18,7 @@ class Solution:
 
             j += 1
         return longest
+        # Time: O(n), Space: O(n)
 """
 AABABBA
  i
