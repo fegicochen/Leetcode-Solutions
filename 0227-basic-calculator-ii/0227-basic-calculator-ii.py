@@ -22,6 +22,7 @@ class Solution:
                 curr_val = 0
         
         return sum(stack)
+        # Time: O(n), Space: O(n)
 
         
 """
