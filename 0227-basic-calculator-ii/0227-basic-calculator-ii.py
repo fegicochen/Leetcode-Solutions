@@ -1,28 +1,49 @@
 class Solution:
     def calculate(self, s: str) -> int:
-        res = 0
-        prev = 0
-        curr = 0
-        oper = '+'
-        for i, v in enumerate(s):
-            # if digit, add to curr number
-            if v.isdigit():
-                curr = curr * 10 + int(v)
-            # if last index or operator, process, reset curr and oper
-            if (not v.isdigit() and v != ' ') or i == len(s) - 1:
-                if oper == '+':
-                    res += prev
-                    prev = curr
-                elif oper == '-':
-                    res += prev
-                    prev = -curr
-                elif oper == '*':
-                    prev = prev * curr
-                elif oper == '/':
-                    prev = int(prev / curr)
+        total_sum = 0
+        last_number = 0
+        curr_val = 0
+        sign = '+'
+        
+        for i, char in enumerate(s):
+            if char.isdigit():
+                curr_val = curr_val * 10 + int(char)
                 
-                oper = v
-                curr = 0
+            if char in "+-*/" or i == len(s) - 1:
+                if sign == '+':
+                    total_sum += last_number
+                    last_number = curr_val
+                elif sign == '-':
+                    total_sum += last_number
+                    last_number = -curr_val
+                elif sign == '*':
+                    last_number = last_number * curr_val
+                elif sign == '/':
+                    last_number = int(last_number / curr_val)
+                
+                sign = char
+                curr_val = 0
+                
+        # Add the very last number processed to the total
+        total_sum += last_number
+        return total_sum
 
-        return res + prev
-        # Time: O(n), Space: O(1)
+"""
+3+2*20-1*4
+   c
+
+3 + 4 - 4 = 3
+
+
+total = 7
+
+curr_val = 4
+last_num
+op = -
+
+if - or + then reset curr to 0 and change op
+
+do once more at end
+
+"""
+        
