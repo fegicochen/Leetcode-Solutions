@@ -9,11 +9,7 @@ class Solution:
         while r < len(fruits):
             fruit = fruits[r]
             width = r - l + 1
-            if len(count) < 2:
-                count[fruit] += 1
-                best = max(best, width)
-                r += 1
-            elif fruit in count:
+            if len(count) < 2 or fruit in count:
                 count[fruit] += 1
                 best = max(best, width)
                 r += 1
@@ -25,7 +21,7 @@ class Solution:
                 l += 1
         
         return best
-        # Time: O(n), Space: O(n)
+        # Time: O(n), Space: O(1)
             
 """
 sliding window:
