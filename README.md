@@ -107,6 +107,7 @@
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
 | [3689-maximum-total-subarray-value-i](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3689-maximum-total-subarray-value-i) |
 | [3875-construct-uniform-parity-array-i](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
+| [3885-design-event-manager](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3885-design-event-manager) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -287,6 +288,7 @@
 | [2502-design-memory-allocator](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2502-design-memory-allocator) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3202-high-access-employees](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3202-high-access-employees) |
+| [3885-design-event-manager](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3885-design-event-manager) |
 ## Two Pointers
 |  |
 | ------- |
@@ -527,6 +529,7 @@
 | [0705-design-hashset](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0705-design-hashset) |
 | [1023-time-based-key-value-store](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1023-time-based-key-value-store) |
 | [2502-design-memory-allocator](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2502-design-memory-allocator) |
+| [3885-design-event-manager](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3885-design-event-manager) |
 ## Queue
 |  |
 | ------- |
@@ -678,6 +681,7 @@
 | [1046-last-stone-weight](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1046-last-stone-weight) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
+| [3885-design-event-manager](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3885-design-event-manager) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -778,6 +782,7 @@
 |  |
 | ------- |
 | [0220-contains-duplicate-iii](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0220-contains-duplicate-iii) |
+| [3885-design-event-manager](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3885-design-event-manager) |
 ## Radix Sort
 |  |
 | ------- |
