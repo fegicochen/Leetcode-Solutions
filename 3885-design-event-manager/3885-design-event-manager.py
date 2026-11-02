@@ -9,7 +9,7 @@ class EventManager:
             self.max_heap.append((-priority, e_id))
         
         heapq.heapify(self.max_heap)
-        # Time: O(nlogk), Space: O(n)
+        # Time: O(n), Space: O(n)
              
     def updatePriority(self, eventId: int, newPriority: int) -> None:
         self.id_to_priority[eventId] = newPriority
@@ -28,7 +28,7 @@ class EventManager:
             else:
                 del self.id_to_priority[e_id]
                 return e_id
-        # T: O(nlogk)
+        # T: O(logk)
 
 
 """
