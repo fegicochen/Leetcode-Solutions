@@ -6,7 +6,9 @@ class EventManager:
 
         for e_id, priority in events:
             self.id_to_priority[e_id] = priority
-            heapq.heappush(self.max_heap, (-priority, e_id))
+            self.max_heap.append((-priority, e_id))
+        
+        heapq.heapify(self.max_heap)
         # Time: O(nlogk), Space: O(n)
              
     def updatePriority(self, eventId: int, newPriority: int) -> None:
