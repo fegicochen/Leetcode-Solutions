@@ -1,30 +1,24 @@
-import heapq
 class EventManager:
+
     def __init__(self, events: list[list[int]]):
-        self.id_to_priority = {e_id: priority for e_id, priority in events}
-        self.max_heap = [(-priority, e_id) for e_id, priority in events]
-        
+        self.event_to_priority = {event: priority for event, priority in events}
+        self.max_heap = [(-priority, event) for event, priority in events]
         heapq.heapify(self.max_heap)
-        # Time: O(n), Space: O(n)
-             
+
     def updatePriority(self, eventId: int, newPriority: int) -> None:
-        self.id_to_priority[eventId] = newPriority
+        self.event_to_priority[eventId] = newPriority
         heapq.heappush(self.max_heap, (-newPriority, eventId))
-        # T: O(logk)
 
     def pollHighest(self) -> int:
-        while self.max_heap:
-            neg_priority, e_id = heapq.heappop(self.max_heap)
-
-            if self.id_to_priority.get(e_id) != -neg_priority:
-                continue
-                
-            else:
-                del self.id_to_priority[e_id]
-                return e_id
+        while self.max_heap and -self.max_heap[0][0] != self.event_to_priority.get(self.max_heap[0][1], -1):
+            heapq.heappop(self.max_heap)
+        
+        if self.max_heap:
+            _, e = heapq.heappop(self.max_heap)
+            del self.event_to_priority[e]
+            return e
         
         return -1
-        # T: O(logk)
 
 
 """
