@@ -17,17 +17,17 @@ class EventManager:
         # T: O(logk)
 
     def pollHighest(self) -> int:
-        while True:
-            if not self.max_heap:
-                return -1
-
+        while self.max_heap:
             neg_priority, e_id = heapq.heappop(self.max_heap)
 
             if self.id_to_priority.get(e_id) != -neg_priority:
                 continue
+                
             else:
                 del self.id_to_priority[e_id]
                 return e_id
+        
+        return -1
         # T: O(logk)
 
 
