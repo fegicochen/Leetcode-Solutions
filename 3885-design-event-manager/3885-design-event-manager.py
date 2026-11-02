@@ -1,23 +1,32 @@
 class EventManager:
 
     def __init__(self, events: list[list[int]]):
-        self.event_to_priority = {event: priority for event, priority in events}
-        self.max_heap = [(-priority, event) for event, priority in events]
-        heapq.heapify(self.max_heap)
+
+        self.priorities = defaultdict(lambda:0, events)
+
+        self.heap = [(-priority, indx) for indx, priority in events]
+        heapify(self.heap)
+
+        return
+
 
     def updatePriority(self, eventId: int, newPriority: int) -> None:
-        self.event_to_priority[eventId] = newPriority
-        heapq.heappush(self.max_heap, (-newPriority, eventId))
+
+        self.priorities[eventId] = newPriority
+        heappush(self.heap, (-newPriority, eventId))
+
+        return
+
 
     def pollHighest(self) -> int:
-        while self.max_heap and -self.max_heap[0][0] != self.event_to_priority.get(self.max_heap[0][1], -1):
-            heapq.heappop(self.max_heap)
-        
-        if self.max_heap:
-            _, e = heapq.heappop(self.max_heap)
-            del self.event_to_priority[e]
-            return e
-        
+
+        while self.heap:
+            priority,indx = heappop(self.heap)
+
+            if self.priorities[indx] == -priority:
+                del self.priorities[indx]
+                return indx
+
         return -1
 
 
