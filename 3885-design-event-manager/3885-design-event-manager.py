@@ -7,11 +7,12 @@ class EventManager:
         for e_id, priority in events:
             self.id_to_priority[e_id] = priority
             heapq.heappush(self.max_heap, (-priority, e_id))
-        # O(nlogk)
+        # Time: O(nlogk), Space: O(n)
              
     def updatePriority(self, eventId: int, newPriority: int) -> None:
         self.id_to_priority[eventId] = newPriority
         heapq.heappush(self.max_heap, (-newPriority, eventId))
+        # T: O(logk)
 
     def pollHighest(self) -> int:
         while True:
@@ -25,7 +26,7 @@ class EventManager:
             else:
                 del self.id_to_priority[e_id]
                 return e_id
-
+        # T: O(nlogk)
 
 
 """
