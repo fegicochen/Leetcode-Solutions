@@ -1,12 +1,8 @@
 import heapq
 class EventManager:
     def __init__(self, events: list[list[int]]):
-        self.id_to_priority = {}
-        self.max_heap = []
-
-        for e_id, priority in events:
-            self.id_to_priority[e_id] = priority
-            self.max_heap.append((-priority, e_id))
+        self.id_to_priority = {e_id: priority for e_id, priority in events}
+        self.max_heap = [(-priority, e_id) for e_id, priority in events]
         
         heapq.heapify(self.max_heap)
         # Time: O(n), Space: O(n)
