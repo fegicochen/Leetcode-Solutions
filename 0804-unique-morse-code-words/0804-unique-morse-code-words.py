@@ -13,4 +13,5 @@ class Solution:
             transformations[code_str] += 1
         
         return len(transformations.keys())
+        # Time: O(n * d), Space: O(n)
         
