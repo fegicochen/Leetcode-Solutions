@@ -13,8 +13,6 @@ class Solution:
                     return True
             return False
 
-        min_x, max_y = float('inf'), float('-inf')
-        max_x, min_y = float('-inf'), float('inf')
         # top boundary
         l = 0
         r = x
