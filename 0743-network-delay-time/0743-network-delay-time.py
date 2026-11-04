@@ -27,7 +27,7 @@ class Solution:
                 if neighbour not in visited:
                     heapq.heappush(min_heap, (time + weight, neighbour))
         
-        return total_time if len(visited) == n else -1
+        return -1
 
 
 
