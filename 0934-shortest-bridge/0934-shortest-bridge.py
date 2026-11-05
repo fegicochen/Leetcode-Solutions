@@ -52,10 +52,6 @@ class Solution:
             steps += 1
         
         return -1
-                
-        
-        
-        
 
 
 """
@@ -67,15 +63,10 @@ Input: grid =
  [1,1,1,1,1]]
 Output: 1
 
-grid = 
-[[2,2,2],
- [2,2,2],
- [0,2,1]]
-
 go and mark one island with 2's. then one will be 1's one will be 2's
 
 bfs off of all nodes of one island and when u make it to second island, record min steps
 
-time: (N*N)^2?
+time: O(N^2), space: O(N^2)
 """
         
