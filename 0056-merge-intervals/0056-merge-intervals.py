@@ -1,29 +1,30 @@
 class Solution:
-    def merge(self, intervals: List[List[int]]) -> List[List[int]]:
+    def merge(self, intervals: list[list[int]]) -> list[list[int]]:
         intervals.sort()
-        res = []
+
+        merged = []
+
         for start, end in intervals:
-            if not res:
-                res.append([start,end])
+            if not merged:
+                merged.append([start,end])
                 continue
             
-            start0, end0 = res[-1]
-            if start <= end0:
-                res[-1] = [start0, max(end0, end)]
+            last_start, last_end = merged[-1][0], merged[-1][1]
+
+            if start <= last_end:
+                merged[-1][1] = max(last_end, end)
             else:
-                res.append([start,end])
-
-        return res
+                merged.append([start,end])
+        
+        return merged
         # Time: O(n log n), Space: O(n)
-
 """
 intervals = [[1,3],[2,6],[8,10],[15,18]]
-[1,6]
+                           ^
+merged = [[1,6],]
 
-sort
-merge if 2 <= 3
-left = 1
-right = max of 3 and 6
+check merged[-1]
+
+start time 2 <= end time 1, overlap. merge
+new end time is max of end times of both
 """
-
-        
