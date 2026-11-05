@@ -4,12 +4,9 @@ class Solution:
         N = len(grid)
         queue = deque()
 
-        visited = set()
         def dfs(r, c):
-            if r < 0 or r >= N or c < 0 or c >= N or (r, c) in visited or grid[r][c] == 0:
+            if r < 0 or r >= N or c < 0 or c >= N or grid[r][c] == 0 or grid[r][c] == 2:
                 return
-            
-            visited.add((r, c))
 
             if grid[r][c] == 1:
                 grid[r][c] = 2
@@ -65,7 +62,8 @@ Output: 1
 
 go and mark one island with 2's. then one will be 1's one will be 2's
 
-bfs off of all nodes of one island and when u make it to second island, record min steps
+bfs off of all nodes of one island and when u make it to second island, return steps taken
+mark as visited along traversing
 
 time: O(N^2), space: O(N^2)
 """
