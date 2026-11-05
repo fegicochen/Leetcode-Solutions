@@ -7,20 +7,20 @@
 
 class Solution:
     def lowestCommonAncestor(self, root: 'TreeNode', p: 'TreeNode', q: 'TreeNode') -> 'TreeNode':
-        if not root:
-            return None
+        if not root or p == root or q == root:
+            return root
+        
+        left_ans = self.lowestCommonAncestor(root.left, p, q)
+        right_ans = self.lowestCommonAncestor(root.right, p, q)
 
-        if root == p or root == q:
+        if left_ans and right_ans:
             return root
 
-        left = self.lowestCommonAncestor(root.left,p,q)
-        right = self.lowestCommonAncestor(root.right,p,q)
-
-        if left and right:
-            return root
-        return left or right
-
-        # Time: O(n), Space; O(h)
+        if left_ans:
+            return left_ans
+        
+        if right_ans:
+            return right_ans
 
 
         
