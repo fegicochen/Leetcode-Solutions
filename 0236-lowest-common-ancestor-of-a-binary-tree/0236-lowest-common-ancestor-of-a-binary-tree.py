@@ -16,11 +16,7 @@ class Solution:
         if left_ans and right_ans:
             return root
 
-        if left_ans:
-            return left_ans
-        
-        if right_ans:
-            return right_ans
+        return left_ans or right_ans
 
 
         
