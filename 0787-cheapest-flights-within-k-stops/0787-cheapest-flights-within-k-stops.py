@@ -23,7 +23,7 @@ class Solution:
             min_stops[node] = stops
 
             for nei, price in graph[node]:
-                if (stops + 1) <= k:
+                if (stops + 1) <= k and (stops + 1) < min_stops.get(nei, float('inf')):
                     heapq.heappush(min_heap, (price_so_far + price, stops + 1, nei))
         
         return -1
