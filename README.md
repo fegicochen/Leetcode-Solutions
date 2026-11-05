@@ -88,6 +88,7 @@
 | [1046-last-stone-weight](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1046-last-stone-weight) |
 | [1202-smallest-string-with-swaps](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1232-check-if-it-is-a-straight-line) |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1260-shift-2d-grid](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1260-shift-2d-grid) |
 | [1288-remove-covered-intervals](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1331-rank-transform-of-an-array) |
@@ -239,6 +240,7 @@
 | [0973-k-closest-points-to-origin](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1202-smallest-string-with-swaps](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1288-remove-covered-intervals](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1331-rank-transform-of-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -515,6 +517,7 @@
 | [0678-valid-parenthesis-string](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0678-valid-parenthesis-string) |
 | [0746-min-cost-climbing-stairs](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 ## Memoization
 |  |
@@ -643,6 +646,7 @@
 | [0302-smallest-rectangle-enclosing-black-pixels](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0302-smallest-rectangle-enclosing-black-pixels) |
 | [0907-koko-eating-bananas](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0907-koko-eating-bananas) |
 | [1023-time-based-key-value-store](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1023-time-based-key-value-store) |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
