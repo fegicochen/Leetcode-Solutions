@@ -26,7 +26,7 @@ class Solution:
 
             max_path = max(max_path, max_so_far)
 
-            return node.val + (max(left_ans, right_ans) if left_ans > 0 or right_ans > 0 else 0)
+            return node.val + max(left_ans, right_ans, 0)
         
         dfs(root)
         
