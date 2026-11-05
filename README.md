@@ -139,6 +139,7 @@
 | [0695-max-area-of-island](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0743-network-delay-time) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1325-delete-leaves-with-a-given-value) |
@@ -171,6 +172,7 @@
 | [0695-max-area-of-island](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0743-network-delay-time) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [1036-rotting-oranges](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1036-rotting-oranges) |
 | [1202-smallest-string-with-swaps](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
@@ -504,6 +506,7 @@
 | [0647-palindromic-substrings](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0647-palindromic-substrings) |
 | [0678-valid-parenthesis-string](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0678-valid-parenthesis-string) |
 | [0746-min-cost-climbing-stairs](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0746-min-cost-climbing-stairs) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 ## Memoization
 |  |
@@ -687,6 +690,7 @@
 | [0703-kth-largest-element-in-a-stream](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0743-network-delay-time](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0743-network-delay-time) |
 | [0767-reorganize-string](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0767-reorganize-string) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0912-sort-an-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1046-last-stone-weight) |
@@ -778,6 +782,7 @@
 | [0399-evaluate-division](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0399-evaluate-division) |
 | [0684-redundant-connection](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0684-redundant-connection) |
 | [0743-network-delay-time](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0743-network-delay-time) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1361-validate-binary-tree-nodes](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1361-validate-binary-tree-nodes) |
 ## Merge Sort
 |  |
@@ -789,6 +794,7 @@
 | ------- |
 | [0399-evaluate-division](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0399-evaluate-division) |
 | [0743-network-delay-time](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0743-network-delay-time) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Ordered Set
 |  |
 | ------- |
