@@ -17,8 +17,8 @@ class Solution:
             if node == dst:
                 return price_so_far
 
-            if stops >= min_stops.get(node, float('inf')):
-                continue
+            # if stops >= min_stops.get(node, float('inf')):
+            #     continue
             
             min_stops[node] = stops
 
