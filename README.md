@@ -303,6 +303,7 @@
 | [0846-hand-of-straights](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0846-hand-of-straights) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0904-fruit-into-baskets](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0904-fruit-into-baskets) |
+| [0981-time-based-key-value-store](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0981-time-based-key-value-store) |
 | [1023-time-based-key-value-store](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1023-time-based-key-value-store) |
 | [1202-smallest-string-with-swaps](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1331-rank-transform-of-an-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1331-rank-transform-of-an-array) |
@@ -389,6 +390,7 @@
 | [0767-reorganize-string](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0767-reorganize-string) |
 | [0804-unique-morse-code-words](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0804-unique-morse-code-words) |
 | [0812-rotate-string](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0812-rotate-string) |
+| [0981-time-based-key-value-store](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0981-time-based-key-value-store) |
 | [1023-time-based-key-value-store](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1023-time-based-key-value-store) |
 | [1108-defanging-an-ip-address](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1108-defanging-an-ip-address) |
 | [1202-smallest-string-with-swaps](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
@@ -565,6 +567,7 @@
 | [0380-insert-delete-getrandom-o1](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0705-design-hashset](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0705-design-hashset) |
+| [0981-time-based-key-value-store](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0981-time-based-key-value-store) |
 | [1023-time-based-key-value-store](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1023-time-based-key-value-store) |
 | [2502-design-memory-allocator](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2502-design-memory-allocator) |
 | [3885-design-event-manager](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3885-design-event-manager) |
@@ -659,6 +662,7 @@
 | [0278-first-bad-version](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0278-first-bad-version) |
 | [0302-smallest-rectangle-enclosing-black-pixels](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0302-smallest-rectangle-enclosing-black-pixels) |
 | [0907-koko-eating-bananas](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0907-koko-eating-bananas) |
+| [0981-time-based-key-value-store](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0981-time-based-key-value-store) |
 | [1023-time-based-key-value-store](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1023-time-based-key-value-store) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
