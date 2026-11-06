@@ -23,6 +23,7 @@ class Solution:
                     queue.append(nei)
         
         return res if len(res) == numCourses else []
+        # Time: O(v + e), Space: O(v + e)
             
         
 
