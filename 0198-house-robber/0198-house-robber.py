@@ -8,6 +8,7 @@ class Solution:
             prev1 = curr
         
         return prev1
+        # Time: O(n), Space: O(1)
 
 
 """
