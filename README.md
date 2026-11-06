@@ -906,4 +906,12 @@
 |  |
 | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0380-insert-delete-getrandom-o1) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
