@@ -19,13 +19,14 @@ class RandomizedSet:
         if val not in self.val_to_idx:
             return False
         
-        idx = self.val_to_idx[val]
-        self.list[-1], self.list[idx] = self.list[idx], self.list[-1]
-        rand_val = self.list[idx]
-        self.val_to_idx[rand_val] = idx
-        self.list.pop()
+        idx = self.val_to_idx[val] # idx of val we deleting
+        last_val = self.list[-1] # last val of list
 
-        del self.val_to_idx[val]
+        self.list[idx] = last_val # update idx to last val so switch
+        self.val_to_idx[last_val] = idx
+
+        self.list.pop() # pop last val
+        del self.val_to_idx[val] # del val to idx
 
         return True
         
@@ -42,6 +43,7 @@ getRandom
 
 remove:
 swap val and last element and pop
+update the dict of the rand el we switched
 dict = {val:idx}
 list = []
 append to list and add val and idx to dict
