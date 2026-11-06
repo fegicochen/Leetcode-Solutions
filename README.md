@@ -51,6 +51,7 @@
 | [0219-contains-duplicate-ii](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0219-contains-duplicate-ii) |
 | [0220-contains-duplicate-iii](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0220-contains-duplicate-iii) |
 | [0238-product-of-array-except-self](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0238-product-of-array-except-self) |
+| [0253-meeting-rooms-ii](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0253-meeting-rooms-ii) |
 | [0268-missing-number](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0283-move-zeroes) |
 | [0286-walls-and-gates](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0286-walls-and-gates) |
@@ -225,6 +226,7 @@
 | [0217-contains-duplicate](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
 | [0220-contains-duplicate-iii](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0220-contains-duplicate-iii) |
 | [0242-valid-anagram](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0242-valid-anagram) |
+| [0253-meeting-rooms-ii](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0253-meeting-rooms-ii) |
 | [0268-missing-number](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0268-missing-number) |
 | [0295-find-median-from-data-stream](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
@@ -327,6 +329,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0202-happy-number) |
+| [0253-meeting-rooms-ii](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0253-meeting-rooms-ii) |
 | [0283-move-zeroes](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0283-move-zeroes) |
 | [0295-find-median-from-data-stream](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0295-find-median-from-data-stream) |
 | [0392-is-subsequence](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0392-is-subsequence) |
@@ -400,6 +403,7 @@
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0238-product-of-array-except-self) |
+| [0253-meeting-rooms-ii](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0253-meeting-rooms-ii) |
 | [0303-range-sum-query-immutable](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0303-range-sum-query-immutable) |
 | [0304-range-sum-query-2d-immutable](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0304-range-sum-query-2d-immutable) |
 | [1480-running-sum-of-1d-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1480-running-sum-of-1d-array) |
@@ -427,6 +431,7 @@
 | [0055-jump-game](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0134-gas-station) |
+| [0253-meeting-rooms-ii](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0253-meeting-rooms-ii) |
 | [0409-longest-palindrome](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0409-longest-palindrome) |
 | [0435-non-overlapping-intervals](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0435-non-overlapping-intervals) |
 | [0621-task-scheduler](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0621-task-scheduler) |
@@ -701,6 +706,7 @@
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
+| [0253-meeting-rooms-ii](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0253-meeting-rooms-ii) |
 | [0295-find-median-from-data-stream](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0355-design-twitter) |
