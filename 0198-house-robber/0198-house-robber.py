@@ -1,10 +1,31 @@
 class Solution:
-    def rob(self, nums: List[int]) -> int:
-        rob1, rob2 = 0, 0
+    def rob(self, nums: list[int]) -> int:
+        prev2, prev1 = 0, 0
 
         for n in nums:
-            temp = max(n + rob1, rob2)
-            rob1 = rob2
-            rob2 = temp
-        return rob2
-        # Time: O(n), Space: O(1)
+            curr = max(prev2 + n, prev1)
+            prev2 = prev1
+            prev1 = curr
+        
+        return prev1
+
+
+"""
+[2,7,9,3,1]
+     ^
+
+prev2 = 2
+prev1 = 7
+
+curr = max(prev2 + n, prev1)
+prev2 = prev1
+prev1 = curr
+
+return prev1
+
+ 
+
+
+
+"""
+        
