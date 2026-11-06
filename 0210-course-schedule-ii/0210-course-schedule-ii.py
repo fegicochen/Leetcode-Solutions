@@ -1,35 +1,34 @@
 class Solution:
-    def findOrder(self, numCourses: int, prerequisites: List[List[int]]) -> List[int]:
-        order = []
-        g = defaultdict(list)
-        for a, b in prerequisites:
-            g[a].append(b)
-        
-        UNVISITED, VISITING, VISITED = 0, 1, 2
-        states = [UNVISITED] * numCourses
+    def findOrder(self, numCourses: int, prerequisites: list[list[int]]) -> list[int]:
+        adj = defaultdict(list)
+        indegree = [0] * numCourses
 
-        # True if no cycle, False if cycle
-        def dfs(i):
-            if states[i] == VISITING:
-                return False
-            elif states[i] == VISITED:
-                return True
-            states[i] = VISITING
-
-            for nei in g[i]:
-                if not dfs(nei):
-                    return False
+        for course, prereq in prerequisites:
+            adj[prereq].append(course)
+            indegree[course] += 1
             
-            states[i] = VISITED
-            order.append(i)
-            return True
+        queue = deque()
 
-        for i in range(numCourses):
-            if not dfs(i):
-                return []
+        for idx, count in enumerate(indegree):
+            if count == 0:
+                queue.append(idx)
         
-        return order
-        # Time: O(V + E), Space: O(V + E)
+        res = []
+        while queue:
+            node = queue.popleft()
+            res.append(node)
+            for nei in adj[node]:
+                indegree[nei] -= 1
+                if indegree[nei] == 0:
+                    queue.append(nei)
+        
+        return res if len(res) == numCourses else []
+            
+        
 
 
+"""
+{0->1, 0->2, 1->3, 3-> 2}
+indegree = {1:1, 2:2, 3:1, 0:0}
+"""
         
