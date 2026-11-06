@@ -9,6 +9,13 @@ class Solution:
         
         return prev1
         # Time: O(n), Space: O(1)
+    """
+    [1,2,3,1]
+           ^
+    prev2 = 4
+    prev1 = 4
+
+    """
 
 
 """
@@ -23,10 +30,6 @@ prev2 = prev1
 prev1 = curr
 
 return prev1
-
- 
-
-
 
 """
         
