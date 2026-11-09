@@ -4,23 +4,22 @@ class Solution:
         COLS = len(grid[0])
         perimeter = 0
         found = False
-
-        visited = set()
+        VISITED = 2
 
         def dfs(r, c):
             nonlocal perimeter
-            if (r,c) in visited:
-                return
-
             if r < 0 or r >= ROWS or c < 0 or c >= COLS:
                 perimeter += 1
                 return
 
-            if grid[r][c] != 1:
+            if grid[r][c] == VISITED:
+                return
+
+            if grid[r][c] == 0:
                 perimeter += 1
                 return
-            
-            visited.add((r,c))
+                
+            grid[r][c] = VISITED
 
             dfs(r + 1, c)
             dfs(r - 1, c)
