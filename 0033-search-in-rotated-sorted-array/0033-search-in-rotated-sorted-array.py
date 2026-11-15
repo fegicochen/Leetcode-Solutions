@@ -44,7 +44,7 @@ Output: 4
         else r side is sorted:
             if target in r side:
                 l = mid + 1
-            else target is in r side:
+            else target is in l side:
                 r = mid - 1
 """
         
