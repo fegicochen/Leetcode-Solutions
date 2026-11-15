@@ -9,7 +9,7 @@ class Solution:
 
             if nums[l] <= nums[mid]: # left side sorted
                 if nums[l] < nums[r]: # min on left side
-                    r = mid - 1
+                    return min(smallest, nums[l])
                 else: # mid on right side cuz right < left
                     l = mid + 1
 
