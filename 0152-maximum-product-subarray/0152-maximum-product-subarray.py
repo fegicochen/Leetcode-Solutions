@@ -4,7 +4,8 @@ class Solution:
         cur_min = nums[0]
         best = nums[0]
 
-        for n in nums[1:]:
+        for i in range(1, len(nums)):
+            n = nums[i]
             temp_max = cur_max * n
             temp_min = cur_min * n
 
