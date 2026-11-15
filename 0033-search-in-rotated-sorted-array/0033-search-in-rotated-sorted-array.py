@@ -24,6 +24,7 @@ class Solution:
                     r = mid - 1
         
         return -1 # couldnt find
+        # Time: O(log n), Space: O(1)
                 
 
 """
