@@ -1,41 +1,49 @@
 class Solution:
-    def search(self, nums: List[int], target: int) -> int:
-        n = len(nums)
-        l, r = 0, n - 1
-        while l < r:
-            m = (l+r)//2
-            if nums[m] > nums[r]:
-                l = m + 1
-            else:
-                r = m
-        min_i = l
+    def search(self, nums: list[int], target: int) -> int:
+        if not nums:
+            return -1
 
-        if min_i == 0:
-            l, r = 0, n - 1
-        elif nums[0] <= target <= nums[min_i - 1]:
-            l = 0
-            r = min_i - 1
-        else:
-            l = min_i
-            r = n - 1
+        l, r = 0, len(nums) - 1
 
         while l <= r:
-            m = (l+r)//2
-            if nums[m] == target:
-                return m
-            elif nums[m] < target:
-                l = m + 1
-            else:
-                r = m - 1
-        return -1
+            mid = (l + r) // 2
 
-        # Time: O(log(n)), Space: O(1)
+            if nums[mid] == target:
+                return mid
+            
+            elif nums[l] <= nums[mid]: # l side is sorted
+                if nums[l] <= target < nums[mid]: # target is on l side so shrink r pointer
+                    r = mid - 1
+                else: # target is on r side so shrink l pointer
+                    l = mid + 1
+            
+            else: # r side is sorted
+                if nums[mid] < target <= nums[r]: # target is on r side
+                    l = mid + 1
+                else: # target is on l side
+                    r = mid - 1
+        
+        return -1 # couldnt find
+                
 
-
-
-
-
+"""
+Input: nums = [4,5,6,7,0,1,2], target = 0
+Output: 4
         
 
+        if mid == target:
+            return index
+        
+        elif left side sorted (l <= mid):
+            if target in left side:
+                r = mid - 1
+            else target is in r side:
+                l = mid + 1
 
+        else r side is sorted:
+            if target in r side:
+                l = mid + 1
+            else target is in r side:
+                r = mid - 1
+"""
         
