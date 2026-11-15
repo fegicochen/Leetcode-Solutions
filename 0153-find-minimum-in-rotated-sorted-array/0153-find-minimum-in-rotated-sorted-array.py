@@ -18,9 +18,6 @@ class Solution:
 
         return smallest
 
-
-
-
 """
 [3,4,5,1,2]
 min_val = 
