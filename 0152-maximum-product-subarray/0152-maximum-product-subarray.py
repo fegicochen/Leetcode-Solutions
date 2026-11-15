@@ -5,15 +5,28 @@ class Solution:
         best = nums[0]
 
         for n in nums[1:]:
-            unknown1 = cur_max * n
-            unknown2 = cur_min * n
+            temp_max = cur_max * n
+            temp_min = cur_min * n
 
-            cur_max = max(n, unknown1, unknown2)
-            cur_min = min(n, unknown1, unknown2)
+            cur_max = max(n, temp_max, temp_min)
+            cur_min = min(n, temp_max, temp_min)
 
             best = max(best, cur_max)
 
         return best
+
+"""
+[2,-5,-2,-4,3]
+          ^
+
+cur_max = 24
+cur_min = -240
+best = 24
+
+
+temp_max = 24
+temp_min = -240
+"""
 
             
 
