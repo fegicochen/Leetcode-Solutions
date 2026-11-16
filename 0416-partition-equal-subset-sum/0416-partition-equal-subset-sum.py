@@ -22,18 +22,3 @@ class Solution:
             possible_sums = new_sums
         
         return False
-
-
-
-"""
-nums = [1,5,11,5]
-22
-11
-
-1+2+3+5 = 11
-5.5?
-
-nums = [1,5,11,5]
-dp = [1,6,11]
-"""
-        
