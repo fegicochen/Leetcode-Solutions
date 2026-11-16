@@ -52,6 +52,7 @@
 | [0219-contains-duplicate-ii](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0219-contains-duplicate-ii) |
 | [0220-contains-duplicate-iii](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0220-contains-duplicate-iii) |
 | [0238-product-of-array-except-self](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0238-product-of-array-except-self) |
+| [0252-meeting-rooms](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0252-meeting-rooms) |
 | [0253-meeting-rooms-ii](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0253-meeting-rooms-ii) |
 | [0268-missing-number](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0283-move-zeroes) |
@@ -235,6 +236,7 @@
 | [0217-contains-duplicate](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
 | [0220-contains-duplicate-iii](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0220-contains-duplicate-iii) |
 | [0242-valid-anagram](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0242-valid-anagram) |
+| [0252-meeting-rooms](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0252-meeting-rooms) |
 | [0253-meeting-rooms-ii](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0253-meeting-rooms-ii) |
 | [0268-missing-number](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0268-missing-number) |
 | [0295-find-median-from-data-stream](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0295-find-median-from-data-stream) |
@@ -913,6 +915,7 @@
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0056-merge-intervals) |
+| [0252-meeting-rooms](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0252-meeting-rooms) |
 ## Randomized
 |  |
 | ------- |
