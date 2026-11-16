@@ -11,6 +11,7 @@ class Solution:
 
             for s in possible_sums:
                 new_sum = s + n
+                new_sums.add(s)
 
                 if new_sum == target:
                     return True
@@ -18,7 +19,7 @@ class Solution:
                 if new_sum < target:
                     new_sums.add(new_sum)
             
-            possible_sums = possible_sums | new_sums
+            possible_sums = new_sums
         
         return False
 
