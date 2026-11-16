@@ -9,10 +9,5 @@ class Solution:
                 return False
         
         return True
-
-
-"""
-
-"""
-
+        # Time: O(n log n), Space: O(1)
         
