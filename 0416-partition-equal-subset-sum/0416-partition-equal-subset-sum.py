@@ -22,3 +22,4 @@ class Solution:
             possible_sums = new_sums
         
         return False
+        # Time: O(n * target), Space: O(target)
