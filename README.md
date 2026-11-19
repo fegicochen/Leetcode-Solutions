@@ -468,6 +468,7 @@
 | [0009-palindrome-number](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0012-integer-to-roman) |
 | [0048-rotate-image](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0048-rotate-image) |
+| [0062-unique-paths](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0069-sqrtx) |
@@ -524,6 +525,7 @@
 | [0045-jump-game-ii](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0055-jump-game) |
+| [0062-unique-paths](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0070-climbing-stairs) |
 | [0091-decode-ways](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0091-decode-ways) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -939,4 +941,8 @@
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0416-partition-equal-subset-sum) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
