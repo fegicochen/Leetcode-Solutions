@@ -12,6 +12,4 @@ class Solution:
                 dp[r][c] = left+above
         
         return dp[-1][-1]
-
-        
-        
+        # Time: O(m * n), Space: O(m * n)
