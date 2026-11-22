@@ -80,6 +80,7 @@
 | [0697-degree-of-an-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0697-degree-of-an-array) |
 | [0704-binary-search](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0705-design-hashset](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0705-design-hashset) |
+| [0721-accounts-merge](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0739-daily-temperatures) |
@@ -152,6 +153,7 @@
 | [0572-subtree-of-another-tree](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0572-subtree-of-another-tree) |
 | [0684-redundant-connection](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0695-max-area-of-island) |
+| [0721-accounts-merge](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -188,6 +190,7 @@
 | [0542-01-matrix](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0542-01-matrix) |
 | [0684-redundant-connection](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0695-max-area-of-island) |
+| [0721-accounts-merge](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -248,6 +251,7 @@
 | [0621-task-scheduler](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0621-task-scheduler) |
 | [0628-maximum-product-of-three-numbers](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0692-top-k-frequent-words](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0692-top-k-frequent-words) |
+| [0721-accounts-merge](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0721-accounts-merge) |
 | [0767-reorganize-string](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0767-reorganize-string) |
 | [0846-hand-of-straights](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0846-hand-of-straights) |
 | [0853-car-fleet](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0853-car-fleet) |
@@ -307,6 +311,7 @@
 | [0692-top-k-frequent-words](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0692-top-k-frequent-words) |
 | [0697-degree-of-an-array](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0697-degree-of-an-array) |
 | [0705-design-hashset](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0705-design-hashset) |
+| [0721-accounts-merge](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0721-accounts-merge) |
 | [0763-partition-labels](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0767-reorganize-string) |
 | [0804-unique-morse-code-words](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0804-unique-morse-code-words) |
@@ -396,6 +401,7 @@
 | [0647-palindromic-substrings](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0647-palindromic-substrings) |
 | [0678-valid-parenthesis-string](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0678-valid-parenthesis-string) |
 | [0692-top-k-frequent-words](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0692-top-k-frequent-words) |
+| [0721-accounts-merge](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0721-accounts-merge) |
 | [0763-partition-labels](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0767-reorganize-string) |
 | [0804-unique-morse-code-words](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0804-unique-morse-code-words) |
@@ -818,6 +824,7 @@
 | [0399-evaluate-division](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0399-evaluate-division) |
 | [0684-redundant-connection](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0695-max-area-of-island) |
+| [0721-accounts-merge](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0721-accounts-merge) |
 | [1202-smallest-string-with-swaps](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1361-validate-binary-tree-nodes](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1361-validate-binary-tree-nodes) |
 ## Trie
