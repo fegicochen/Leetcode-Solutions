@@ -37,11 +37,7 @@ class Solution:
             res.append([name] + emails)
         
         return res
-
-
-
-
-
+        # n = total emails. Time: O(n log n), Space: O(n)
 
 
 """
