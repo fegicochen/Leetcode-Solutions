@@ -35,6 +35,7 @@ class Solution:
                         visited.add(dest)
             
         return -1
+        # Time: O(n^2), Space: O(n^2)
 """
 [[-1,-1],
  [-1,3]]
