@@ -27,17 +27,12 @@ class Solution:
                 if node == n*n:
                     return steps
 
-                for i in range(node + 1, node + 7):
-                    if i <= n*n:
-                        row, col = num_to_coords(i)
-                        if board[row][col] != -1:
-                            i = board[row][col]
-                            if i not in visited:
-                                q.append(i)
-                                visited.add(i)
-                        elif i not in visited:
-                            q.append(i)
-                            visited.add(i)
+                for i in range(node + 1, min(n*n, node + 6) + 1):
+                    row, col = num_to_coords(i)
+                    dest = board[row][col] if board[row][col] != -1 else i
+                    if dest not in visited:
+                        q.append(dest)
+                        visited.add(dest)
             
         return -1
 """
