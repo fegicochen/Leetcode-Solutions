@@ -10,11 +10,9 @@ class Solution:
                 record.pop()
             else:
                 record.append(int(op))
-
-        if not record:
-            return 0
         
         return sum(record)
+        # Time: O(n), Space: O(n)
 
 
 """
