@@ -3,11 +3,11 @@ class Solution:
         fives = 0
         tens = 0
 
-        for bill in bills: # [5,5,10,10,20]
+        for bill in bills:
             if bill == 5:
                 fives += 1
 
-            elif bill == 10: #  ^
+            elif bill == 10:
                 if fives == 0:
                     return False
                 fives -= 1
@@ -27,6 +27,7 @@ class Solution:
                         return False
         
         return True
+        # Time: O(n), Space: O(1)
 
 """
 fives = 0
