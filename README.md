@@ -88,6 +88,7 @@
 | [0804-unique-morse-code-words](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0804-unique-morse-code-words) |
 | [0846-hand-of-straights](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0846-hand-of-straights) |
 | [0853-car-fleet](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0853-car-fleet) |
+| [0860-lemonade-change](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0860-lemonade-change) |
 | [0904-fruit-into-baskets](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0904-fruit-into-baskets) |
 | [0907-koko-eating-bananas](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0907-koko-eating-bananas) |
 | [0909-snakes-and-ladders](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0909-snakes-and-ladders) |
@@ -465,6 +466,7 @@
 | [0763-partition-labels](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0767-reorganize-string) |
 | [0846-hand-of-straights](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0846-hand-of-straights) |
+| [0860-lemonade-change](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0860-lemonade-change) |
 | [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
 | [3075-maximize-happiness-of-selected-children](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3075-maximize-happiness-of-selected-children) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/fegicochen/Leetcode-Solutions/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
