@@ -582,6 +582,7 @@
 | [0735-asteroid-collision](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0853-car-fleet) |
+| [0901-online-stock-span](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0901-online-stock-span) |
 ## Design
 |  |
 | ------- |
@@ -598,6 +599,7 @@
 | [0380-insert-delete-getrandom-o1](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0705-design-hashset](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0705-design-hashset) |
+| [0901-online-stock-span](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0901-online-stock-span) |
 | [0981-time-based-key-value-store](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0981-time-based-key-value-store) |
 | [1023-time-based-key-value-store](https://github.com/fegicochen/Leetcode-Solutions/tree/master/1023-time-based-key-value-store) |
 | [2502-design-memory-allocator](https://github.com/fegicochen/Leetcode-Solutions/tree/master/2502-design-memory-allocator) |
@@ -810,12 +812,14 @@
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0295-find-median-from-data-stream) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0901-online-stock-span](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0901-online-stock-span) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0739-daily-temperatures](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0853-car-fleet) |
+| [0901-online-stock-span](https://github.com/fegicochen/Leetcode-Solutions/tree/master/0901-online-stock-span) |
 ## Geometry
 |  |
 | ------- |
