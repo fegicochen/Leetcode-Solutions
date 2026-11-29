@@ -12,6 +12,7 @@ class StockSpanner:
 
         self.prices.append((price,curr_span))
         return curr_span
+        # Time: O(1)
 
 
 # Your StockSpanner object will be instantiated and called as such:
@@ -19,21 +20,17 @@ class StockSpanner:
 # param_1 = obj.next(price)
 
 """
-prices = [(100,1),(80,1),(60,1),(70)]
+prices = [(100,1),(85,6)]
 
 price = 70
 
-if not prices:
-    prices.append((price,1))
-    return 1
-
 curr_span = 1
-while price >= prices[-1][0]:
+while self.prices and price >= prices[-1][0]:
     _, span = prices.pop()
     curr_span += span
 
 prices.append((price,curr_span))
 return curr_span
 
-
+since it only adds and removes at most once per price, amortized O(1) per call
 """
