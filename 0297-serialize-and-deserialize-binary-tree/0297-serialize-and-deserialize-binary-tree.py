@@ -25,6 +25,7 @@ class Codec:
 
         dfs(root)
         return ','.join(encoded)
+        # Time: O(n)
         
 
     def deserialize(self, data):
@@ -50,6 +51,7 @@ class Codec:
                 return node
     
         return build()
+        # Time: O(n)
 
 # Your Codec object will be instantiated and called as such:
 # ser = Codec()
